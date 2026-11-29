@@ -25,12 +25,28 @@
    "shipped": "2026-11-27T23:36:34Z",
    "step": "lossless"
   },
+  "Gordon_Worley_Pulley_Automating_Maintenance_with_AI": {
+   "bytes": 3594260,
+   "file": "PLATFORMday San Francisco 2026 Q4 - Gordon Worley - Gordon_Worley_Pulley_Automating_Maintenance_with_AI.pdf",
+   "id": "15M5P0eOlSDsuaumfNcFbiASfMer_HIvB",
+   "modified": "2026-11-29T00:58:29.230Z",
+   "shipped": "2026-11-29T12:16:23Z",
+   "step": "lossless"
+  },
   "Richard_Goetz_GLZR_DEVSECOPS_at_the_Speed_of_AI": {
    "bytes": 109603,
    "file": "PLATFORMday San Francisco 2026 Q4 - Richard Goetz - Richard_Goetz_GLZR_DEVSECOPS_at_the_Speed_of_AI.pdf",
    "id": "1fUeomZlH0i7uyvesNTv7kvwONTrTWT6o",
    "modified": "2026-11-06T15:25:38.536Z",
    "shipped": "2026-11-07T10:30:24Z",
+   "step": "lossless"
+  },
+  "Sujoy_Datta_Choudhury_Amazon_Agent_Config_Is_Platform_Config": {
+   "bytes": 3987510,
+   "file": "PLATFORMday San Francisco 2026 Q4 - Sujoy Datta Choudhury - Sujoy_Datta_Choudhury_Amazon_Agent_Config_Is_Platform_Config.pdf",
+   "id": "1dDaATsX_r0dS5RzE-RHW6bLNm7wV1VCR",
+   "modified": "2026-11-29T06:41:40.616Z",
+   "shipped": "2026-11-29T12:16:34Z",
    "step": "lossless"
   }
  }
