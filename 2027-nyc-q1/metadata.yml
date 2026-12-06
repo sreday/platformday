@@ -1,5 +1,5 @@
 # PLATFORMday NYC 2027 Q1 - Thursday 25 February 2027 at Harness HQ, New York (the day before SREday NYC, same office).
-# Free event like the other PLATFORMdays. Luma event still to be created.
+# Paid event (like London 2027 Q2). Luma event still to be created.
 
 # start time includes timezone at the end relative to UTC
 start_time: "2027-02-25T09:00:00-05:00"
@@ -12,6 +12,8 @@ location_string: "Harness HQ, New York, US"
 city_name: "NYC"
 # get this from the event url (empty until the Luma event exists = "Tickets will be available soon")
 luma_evt:
+# paid event: no FREE badge, the teasers show the PLAT20 / PLAT40 ball
+registration_free: false
 cfp_url: https://cfp.ninja/e/platformday-2027-nyc-q1
 
 # the number of tracks needs to be the same per day
@@ -19,11 +21,10 @@ cfp_url: https://cfp.ninja/e/platformday-2027-nyc-q1
 days: 1
 attendees: 80
 speakers: 10+
-tracks: 2
+tracks: 1
 
 rooms:
 - main room
-- meeting room
 
 breaks:
 - title: Coffee break
