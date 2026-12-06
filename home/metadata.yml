@@ -50,6 +50,13 @@ events:
     size: medium
     youtube_playlist:
 
+  - name: PLATFORMday NYC 2027 Q1
+    location: Harness HQ, New York, US
+    photo_url: ./assets/images/events/platformday-2027-nyc-q1.png
+    url: ./2027-nyc-q1/
+    size: medium
+    youtube_playlist:
+
   - name: PLATFORMday London 2027 Q2
     location: Everyman Canary Wharf, London, UK
     photo_url: ./assets/images/events/platformday-2027-london-q2.png
