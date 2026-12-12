@@ -25,6 +25,8 @@ rooms:
 - main room
 - mini room
 
+# The Hello intro is listed in the breaks below, where it was held (keeps the published schedule).
+hello_in_breaks: true
 breaks:
 - title: Doors open
   duration: 60
