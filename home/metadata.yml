@@ -48,7 +48,7 @@ events:
     photo_url: ./assets/images/events/platformday-2026-san-francisco-q4.png
     url: ./2026-san-francisco-q4/
     size: medium
-    youtube_playlist:
+    youtube_playlist: https://www.youtube.com/playlist?list=PLAS57ZmBJQsM
 
   - name: PLATFORMday NYC 2027 Q1
     location: Harness HQ, New York, US
