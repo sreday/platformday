@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Timothy Porter: Zero-Waste Compute: Turning Idle Workstations into a Private AI Cluster | PLATFORMday Austin 2026 Q4</title>
+	<link rel="canonical" href="https://platformday.com/2026-austin-q4/Timothy_Porter_Mod_Tech_Labs_ZeroWaste_Compute_Turning_Idle_Workstations_into_a_Private_AI_Cluster">
+	<!-- link previews: _build/og_images.py -->
+	<meta property="og:title" content="Timothy Porter: Zero-Waste Compute: Turning Idle Workstations into a Private AI Cluster | PLATFORMday Austin">
+	<meta property="og:description" content="Most studios and engineering teams own a fleet of powerful GPU workstations that sit idle every night and weekend, then rent cloud GPUs for their AI pipelines. At MOD we are building NOAH, a coming...">
+	<meta property="og:type" content="article">
+	<meta property="og:url" content="https://platformday.com/2026-austin-q4/Timothy_Porter_Mod_Tech_Labs_ZeroWaste_Compute_Turning_Idle_Workstations_into_a_Private_AI_Cluster">
+	<meta property="og:site_name" content="PLATFORMday">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://platformday.com/og/712b342700b4687e.jpg">
+	<meta property="og:image:secure_url" content="https://platformday.com/og/712b342700b4687e.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="675">
+	<meta property="og:image:alt" content="Timothy Porter: Zero-Waste Compute: Turning Idle Workstations into a Private AI Cluster | PLATFORMday Austin">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@platformday_com">
+	<meta name="twitter:creator" content="@platformday_com">
+	<meta name="twitter:title" content="Timothy Porter: Zero-Waste Compute: Turning Idle Workstations into a Private AI Cluster | PLATFORMday Austin">
+	<meta name="twitter:description" content="Most studios and engineering teams own a fleet of powerful GPU workstations that sit idle every night and weekend, then rent cloud GPUs for their AI pipelines. At MOD we are building NOAH, a coming...">
+	<meta name="twitter:image" content="https://platformday.com/og/712b342700b4687e.jpg">
+	<meta name="twitter:image:alt" content="Timothy Porter: Zero-Waste Compute: Turning Idle Workstations into a Private AI Cluster | PLATFORMday Austin">
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Most studios and engineering teams own a fleet of powerful GPU workstations that sit idle every night and weekend, then rent cloud GPUs for their AI pipelines. At MOD we are building NOAH, a coming...">
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=dee1df0bea">
+	<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=599a5a76a9">
+	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=232851e048">
+	<link rel="manifest" href="./assets/site.webmanifest?v=19feeb0f3e">
+
+	<!-- Google Font -->
+	<link rel="stylesheet" href="/assets/css/fonts.css?v=ac4f21e544">
+
+	<!-- FontAwesome JS-->
+	<link rel="stylesheet" href="/assets/css/icons.css?v=25ca3d318d">
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="/assets/css/theme.css?v=e67a870d10">
+
+
+
+
+
+<script>/* analytics load after the page is shown (venue wifi) */function _later(f){addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(f)})}</script>
+<!-- Twitter conversion tracking base code -->
+<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],_later(function(){a.parentNode.insertBefore(u,a)}))}(window,document,'script');
+	twq('config','ofo1h');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+	<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "VideoObject",
+ "name": "Zero-Waste Compute: Turning Idle Workstations into a Private AI Cluster",
+ "description": "Most studios and engineering teams own a fleet of powerful GPU workstations that sit idle every night and weekend, then rent cloud GPUs for their AI pipelines. At MOD we are building NOAH, a coming feature that quietly harvests that idle capacity: - it runs AI jobs on a desk machine while nobody is using it; - it steps aside the moment its owner comes back; - it keeps every job and every byte of data inside the company's own walls. This talk shares what we have learned so far: - Defining \"idle\" was hard. Our first version mistook our own background services for a user's workload, so it never harvested anything. - The owner must always win. Jobs pause first, then are evicted and requeued. Courtesy evictions must never count as job failures. - One unreachable server must not trigger a fleet-wide shutdown. We learned this when a routine restart made every machine stop its own models. - Windows needs a lighter runtime. Docker Desktop is too heavy to leave running on an artist's machine, so we are building on Microsoft's new WSL containers, which became generally available this fall. They start only when a job runs and disappear when it's done. You'll leave with a practical checklist for harvesting idle compute safely: presence detection, preemption, scheduling, network lockdown and proving where your data went.",
+ "thumbnailUrl": [
+  "https://platformday.com/2026-austin-q4/teasers/Timothy%20Porter.png",
+  "https://i.ytimg.com/vi/F0GL76suinQ/hqdefault.jpg"
+ ],
+ "embedUrl": "https://www.youtube.com/embed/F0GL76suinQ",
+ "url": "https://platformday.com/2026-austin-q4/Timothy_Porter_Mod_Tech_Labs_ZeroWaste_Compute_Turning_Idle_Workstations_into_a_Private_AI_Cluster.html",
+ "inLanguage": "en",
+ "publisher": {
+  "@type": "Organization",
+  "name": "PLATFORMday",
+  "url": "https://platformday.com/"
+ },
+ "uploadDate": "2026-11-19T09:00:00-05:00",
+ "recordedAt": {
+  "@type": "Event",
+  "@id": "https://platformday.com/2026-austin-q4/#event",
+  "name": "PLATFORMday Austin 2026 Q4",
+  "url": "https://platformday.com/2026-austin-q4/",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "The Sunset Room",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Austin",
+    "streetAddress": "The Sunset Room, 310 E 3rd St, Austin, TX 78701, USA",
+    "addressCountry": "United States"
+   }
+  },
+  "startDate": "2026-10-15T09:00:00-05:00",
+  "endDate": "2026-10-15T18:00:00-05:00"
+ },
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Timothy Porter",
+   "worksFor": {
+    "@type": "Organization",
+    "name": "Mod Tech Labs"
+   },
+   "sameAs": "https://www.linkedin.com/in/timothymporter/?isSelfProfile=true"
+  }
+ ],
+ "keywords": [
+  "PLATFORMday",
+  "PLATFORMday Austin 2026 Q4"
+ ],
+ "transcript": "I think you guys are all here for a really fun time. Is that? Some of you, okay. So, who here builds and works on platforms and who here works on individual systems? Or like how many of you guys are all the way down DevOps level or how many of you guys are all the way down in in sys admin and things like that? So, who's here sys admin side? Got some sys admin and then who is more on DevOps? And who here is just trying to learn more about how to make things all work together? Some people, okay, cool. What we're going to talk about is Noah, which is a networked opportunistic automation of hardware. And so the whole idea is and I don't know if you guys saw the Forbes article, the big problem that's now coming when everybody's either working on AI or if you're working on systems is not the fact that we can't get better tools or we can't make better tools, it's the fact that we can't process them or we can't harness them well enough. Being able to build tools is absolutely amazing and a lot of people are really good at that. That's actually where my background comes from. I spent my career in video games and movies. In video games, I was what was called a technical artist. So, I worked as an interdepartmental liaison between different teams. So, it means code would come in or maybe some designer would have a really amazing idea. We're going to do a 100-headed Hydra. That's a really great idea. The art teams over there, they're building anything other than drawing cats and everything like that. The design team, they're really happy if they could get that worked in. The engine team is sitting there going, hey, how do we get 100 heads on the screen? And where I would sit is I would sit as the speech in between the ivory tower going, hey, what's best for the game and how do we actually make these things get implemented? So, I would sit down with the engineering team and go, hey, cool, how many heads can we actually get on the screen at any individual time? Maybe it's 50, maybe it's 55, something like that. And then I would go back to the art team and go, hey, look, if I went ahead and I made a auto head generator where changes all the different you have eyebrows and different things like that would change. And then I went back to the team and go, hey, look, if we did this, what would that bridge look like? Would this make it easier? In the end, you would end up getting 85-95% of what everybody wanted, but what would you end up getting is a solution that actually works for the product in the production. So my whole focus was to act and build tools that would actually bridge all of the different gaps. In film, I worked as a pipeline technical director. So I worked on things like Alice in Wonderland Through the Looking Glass. I worked at Sony Pictures Imageworks. And my whole focus there was to help artists be able to go ahead and integrate what they were working on into their individual tools. And so my big focus, as you can tell, is being able to make it to where everybody can work together and we can use what we already have in a much more magnified fashion. What my company does is we still continue been working at this one for about six years. I'm the CTO there at Montek Labs. And what we do is we actually build workflows, processes, and pipelines. And we have a platform that mostly film studios, that's our biggest beachhead market that's on that. And they use us to build workflows and automated systems and things like that. We do have clients that are in medical, B2B to G, so we have clients that are government. And so what we did was we built this platform that made it easier for all of them to go ahead and stand up. So it is can be used as an orchestrator. It can also be a macro orchestrator. So it can sit on top top of things like Kubernetes and things like that. And then when our laptops go to sleep, nobody can see our talk. But its entire focus is how do we go ahead and make it easier for people to go ahead and build workflows, systems, being API first and different things like that. What we're talking about is utilization of that hardware that everyone has. I have a laptop in front of me that has a decent amount of compute and most other systems do. I see a decent amount of reclaimable hardware that's in front of me right now. So obviously, whenever you build a system and you build tools, they need a place to go ahead and process. You may have the luxury of having a giant farm. Most of the studios that we work at, they have render farms. They're a bunch of GPUs that kind of sit in a corner and different things like that. But they also have a decent amount of artists and they have these artist systems that somebody goes to a meeting, lunch, different things like that. How do you deal with that? How do you sit there and as a company go, hey look, we've spent $20,000 on every single artist computer, but they're only really there for eight hours a day. What can we do with that? And so that's where you end up looking at being able to go ahead and harvest all of those different processes. And once again, these aren't new ideas. It's just a new spin on it. How do you go ahead and do that in a secure fashion? How do you go ahead and maintain that? And then how do you put it all together? And like Pixar has one. They have Nimby, which is not my backyard. But there's a couple of different things and these are different ideas that you guys can take yourself that you'll end up liking on how to go ahead and implement it now that we have a decent amount of processing power to understand where processes should go. And I know it sounds a little weird, but we'll get into that in a second. So what's the big thing when we're talking about the cost of idle? At many of the different studios that we work at and film studios particularly, they're spending on average per year for about 20 artists and it's up costing them about half a million dollars in leftover compute where they have to either burst up into a cloud or they're going to be able to use AWS, Azure, something like that. If they're doing standard coding, maybe they're going into Cloud or different things like that and they're like, hey, I have all of these different capabilities. What do I do with them? What are the costs? The cost is longer time rental and everything that's in between. And then of course, we talked a little bit on this. Why not just do Cloud? Why not utilize Cloud GPUs and different things like that? Some of the big issues, I was actually at Sony at the time where there was the huge hack that ended up happening. There was leftover data information people went through. Everybody from social security numbers were taken out and then films and things like that. And while the industry doesn't run on the world of secrecy, they do like to keep their intellectual property hidden behind scenes because when you go ahead and you give away the ending to a movie, people don't go to it. And that's a huge thing. So if you can go ahead and instead, I've got all these idle computers and all these idle systems, I don't have to go to the cloud. I'm not worried about that data then possibly leaving as things are going along. So let's move on to the next one cuz that is always a big one. So the big core idea and like I said at the beginning of this, it's zero new hardware, zero data leaving the building. How do you go ahead and use what you already own when nobody's using it? So let's get into the big parts behind it. So the hard part, people come back. And this is something that when you build a system like this, it's really important. If somebody comes back to their desk and suddenly their entire system is taken over by a process, they're not going to be really happy. They're not going to be able to do whatever they were doing. A lot of times you have a 3D artist, they have a really good system. Maybe they're doing something in 3D Studio or Maya or they're doing an animation or something like that. When they come back, you have to be able to go ahead and give that back to them. So if the job slows down, people won't adopt it. They'll turn it off. They won't deal with it. They're going to throw it away. So how do you make it to where when you have to think artist, you're talking about literally people who and a lot of these people would prefer to be on a piece of paper to do their job. How do you get them to adopt something that's so massively technological, but at the same time is seamless and hides in the background so that they can actually enjoy the benefits of it, but at the same time they don't have to worry about how it happens or how it's implemented. So it has to be a very slick kind of system. And so what it takes is you have to be able to detect them coming back and you have to be able to go ahead and evict that work, save that work, and deal with that work whenever they go ahead and they do that. So system goes idle and we have a couple of different ways that we check and we understand how the system is idle. One of the big things, obviously if nobody's done keyboard in a while, you can also look at people's their calendars and go hey look, we know this person's going to be out. Maybe if they've been sick for the last couple of days, you can have a couple of different ways that you can deal on that. Because the last thing that you want to do is if somebody's just gone away for a 30-minute meeting, you put a really big workload on there because it takes a considerable amount of time to go ahead and evict it. And not only that, the possibility of somebody coming back for a meeting or maybe they just went to the restroom and then you doing that, then you lose that work. And it's not to say that you can't re-queue that or deal with that some other way, it's just really inefficient when it comes to actually dealing with a massive amount of data as things are going around. So, you don't want to lose work, don't want to deal with that. The architecture and this is something that you end up looking at. The way that we deal with orchestration, and I think every group should start looking at it in a different way, is you want to understand what the capabilities of each one of the systems are. And the reason of that is not just so that you don't over-provision whatever server that you're going to, it's so that you can also understand as you're doing these workstations that when you need to go down to scheduling an orchestration or job queue as you're going along, you know what your evict time is, you know how much RAM, CPU, GPU. Maybe, and this happens really often, uh a lot of different companies and we were just actually in Amsterdam recently, HP and NVIDIA sent us there to go ahead and give some talks on this. HP is seeing a number of different companies that are reducing the purchases of their laptops. And it's not just because the cost has gone up, it's also because every single one of them goes, hey, you know what? We over-provisioned the last time. We bought way too much hardware for these different groups and they're not utilizing it. We're not seeing a true ROI for giving somebody an $8,000 laptop versus a $4,000 laptop. So, in situations like that, you want to be able to go ahead and go, hey, look, actually you didn't over-provision, you perfectly provisioned. And the reason why you perfectly provisioned is I can give you this data and information. This says that while they're gone, they can run this very massive workload. They can run these processes and even that over weekends and everything like that. And then that makes it to where it's a lot easier for companies to go ahead and swallow, and it's a nicer experience for everyone that's involved. If you're a 3D artist and you're like, hey, we're seeing a $4,000 laptop, I'm talking about in pro level when you're talking about the GPU that you get on that, it's not as nice as an $8,000 laptop is. So they can sit there and then go, hey, look, they get something that is a much nicer experience for them. And then on the flip side, the company can go, hey, actually, I keep doing this. Go to sleep. Hey, actually, this is actually a really good thing for them to go ahead and use this processing that's over. So being able to go ahead and look at the different servers and processes and hardware that you have, and then being able to go ahead and tie them up with each other. So what you do on one side is you actually profile all of your systems. You know what your system's capable of. And on the other side, you take all of the processes that are going through, you run some simulated benchmarks on that. And then between the two of them, you can much more intelligently schedule and process and orchestrate between the two of them. We have that as an go a little bit further back. We have Mod CE, which is coming out, which are core system that is under Apache license. So you guys can all pick it up and it all has that capability and Noah and all this other stuff that's on it that I've kind of talked about that's in there. So wonderful picture of it running through all the computers. And you can envision yourself in here. Let's be honest. Being able to go ahead and say, hey, someone's tucked away, this laptop isn't being utilized, and then everything in between gets run and done faster. So how do we talk about pausing and rescheduling? And this is two different sides. Once again, we already talked about this is how you ensure that you're doing the orchestration intelligently. You're sending it to the right place. And then when it gets to eviction kind of setup, this is where stuff gets a little bit nasty. Being able to understand you have to be intelligent about checkpointing, about preempting. Hey, this person, actually when they come back, they're wanting to run and gone. They want to go immediately versus some other groups where they come back to their laptop in 30 second wait isn't such a big deal for them because they're just doing something like reading emails or something like that. And so we have different capabilities. You can slide that up and down based on that individual user. So it ends up learning based on past processes of what they've done and what their needs are and how they utilize their needs and things like that. So Noah can jump up and down. And do Once again, this is not Like I said, this is not new ideas or anything like that. It's just really fun tricks and tips when you're talking about how do I make something that's supposed to be hidden behind the scenes that people really get a whole bunch of use out of it, but if I screw it up, they're never going to touch it. And it's always fun little dance and kind of game that's on that. And the other thing, and this is where kind of stuff happens, and we talked about this a little bit, is you want to be able to intelligently migrate these jobs. And so Once again, and this doesn't have to be like just an AI workload. This can be any style of processes. We do everything from image processing, photogrammetry, 3D scan stuff, whatever a company really needs to utilize and they need to do. As long as you can deal with that intelligently and you can re queue Yeah, I said it right the first time. The data as it's going along is really good. If anybody hasn't played with If you're doing a Windows setup, WSL is super cool. Its eviction is actually faster than Docker and Docker Desktop. It also allows for the reclaiming of storage. If anybody Has anybody played with WSL and how it deals with storage and things like that? It's horrible. And we have a decent amount of companies that are Windows first, but all their processes are either on Linux or they need to be able to go ahead and do processes that are through a Linux command prompt and things like that. So they are using WSL and we're pushing them over to WSL C because it's like a Docker container, but it actually has a number of different capabilities. Right now, there's a couple of things that are missing if anybody hasn't played with it yet, including you can you can't bifurcate GPUs. So it sends all the GPUs through, but it's going to get better. But that's definitely one way to go ahead and if you're in a Windows environment, build a native application to go ahead and allow for eviction easier and faster. And we're talking about it's like 10x faster and I'm just going to pop my peas the whole time. 10x faster. And this is something we talked a little bit about, and this is the aware scheduling. And it doesn't necessarily have to be just GPU aware. This is a little bit of an older deck on ours. It can be any process aware. And this is the understanding that this specific process and if you do enough simulated runs, this is where stuff gets really fun. You can deal with things in the fourth dimension. You start dealing with time. So you can start doing like batch processes on entire systems. Go, hey look, based on this specific process that we have, I can run a non-contentious process over top of it. If I have a a process timeline and there's a RAM hit that happens here and I have another one where the RAM hit happens at the very beginning because it does like a a data pull and then it does a drop or maybe that's just an API call. You can end up batching all of this data together and then either A, if they're the same and maybe there's a RAM hit that happens and then there's another one that happens about the same time, you can do an offset and different things like that. So being able to understand as you're doing this and where you're going to go ahead and once again, schedule matching, where the idle detection is going and then of course at the very end, where the available workstations are. If you do and really intelligent, now I was actually talking with a group around this. I know some of you guys are really excited about IPv6. You can do tail net on top of that and there's an open source version of tail net called head scale that you can utilize. And then that allows you to go ahead and hook all of the different systems and femoral what are called magic IP addresses. And so then if you're doing like Docker containers that are bouncing around wherever they are, guess what? That Docker container, even if it's on my laptop, your laptop, his laptop or something like that, they can get the same magic IP address, which then allows you to go ahead and route things like API calls back and things like that because you need a push pull that's on that, right? And so you know when it goes over here, that just gets the magic IP address update. And then in front of it, you don't end up having to do something like metal LB or things like that and exhaust all of your open IP addresses and things like that. Really fun way of dealing with. So and this is the biggest thing that I've been dealing with a lot lately and it's not just on on my individual processing. It's also been on studios. Keeping data in house has been a huge issue and I don't know how many people are working either DOD government sector or anything like that. Are you having fun with some of the new let's push CMMC, let's pull back CMMC and then the new ephemeral. Yeah, okay, I can got I have a nasty nod. Nasty nod, I'll take it. And the bigger problem if anybody does anything that involves government AI or anything that can even be construed as possibly government and AI. If you're working on something like Claude or anything like that, it'll kick it out immediately. You can't get any of that processing done and different things like that. So keeping that data in the house, not just because it's a really good idea, may be a requirement. A really fun way if you guys are doing a lot of LLM work, once you have one of these kind of Noah setups and you have all of these LLMs that are turning on and off or these processes that are turning on and off, putting switch yard in front is actually really helpful so you can use Claude and then you can tell it, hey, I need you to"
+}</script>
+	
+<meta name="build" content="5a376532cf95">
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script>_later(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-CQ2KV6LK8G';document.head.appendChild(s)})</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CQ2KV6LK8G');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-17496979257');
+</script>
+
+<style>
+	.tinted {
+		box-shadow: 0 3000px rgba(0, 0, 0, 0.5) inset;
+	}
+	.retro {
+		font-family: 'Monoton', sans-serif;
+	}
+	.logo {
+		font-size: 5rem;
+		color: white;
+		font-weight: 400;
+	}
+	.theme-bg-primary {
+		background: #E2971D;
+	}
+	.hero-block .social-list li, footer .social-list li {
+		font-size: 1.75rem;
+	}
+	.hero-block .social-list li a, footer .social-list li a {
+		color: white;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	section[id] {
+		scroll-margin-top: 70px;
+	}
+	#home {
+		scroll-margin-top: 70px;
+	}
+	.hero-cta a, .hero-cta a:hover { text-decoration: none; }
+	:root {
+		--brand: #E2971D;
+		--brand-light: color-mix(in srgb, #E2971D 70%, white);
+		--brand-lighter: color-mix(in srgb, #E2971D 45%, white);
+		--brand-lightest: color-mix(in srgb, #E2971D 15%, white);
+		--brand-pale: color-mix(in srgb, #E2971D 10%, white);
+		--brand-dark: color-mix(in srgb, #E2971D 100%, black 20%);
+		--brand-darker: color-mix(in srgb, #E2971D 100%, black 35%);
+	}
+	.header {
+		/* a heavier frost (Marek 2026-10-13): at 12px, headings scrolling under the bar showed as a dark smudge */
+		background: rgba(20, 28, 37, 0.62) !important;
+		backdrop-filter: blur(30px) saturate(140%);
+		-webkit-backdrop-filter: blur(30px) saturate(140%);
+		border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+	}
+  /* speaker cards and the talk page's speaker / abstract boxes as frosted grey glass panes over a soft aurora (Marek
+     2026-10-14, option A of Desktop "speaker-glass-shards-2026-10-14"; buttons and icons keep their old design).
+     Opt-in: the section gets .spk-glass and a <div class="spk-aurora">. Phones skip the blur (dozens of blurred cards are
+     heavy there) and use a slightly more opaque grey, which reads the same over the already-blurred aurora. */
+  .spk-glass { position: relative; isolation: isolate; overflow: clip; }
+  .spk-aurora { position: absolute; inset: 0; z-index: -1; pointer-events: none; filter: blur(60px);
+    background: radial-gradient(40% 30% at 10% 12%, color-mix(in srgb, var(--brand) 40%, transparent), transparent 70%),
+      radial-gradient(35% 28% at 88% 10%, rgba(245,158,11,.30), transparent 70%),
+      radial-gradient(40% 30% at 72% 52%, rgba(20,184,166,.20), transparent 70%),
+      radial-gradient(42% 30% at 18% 62%, color-mix(in srgb, color-mix(in srgb, var(--brand) 45%, #ec4899) 30%, transparent), transparent 70%),
+      radial-gradient(40% 28% at 85% 90%, color-mix(in srgb, var(--brand) 30%, transparent), transparent 70%); }
+  .spk-glass .card { background: rgba(226,227,232,.5); border: 1px solid rgba(255,255,255,.72); border-radius: 26px; overflow: hidden;
+    -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
+    box-shadow: 0 18px 44px rgba(30,15,40,.14), inset 0 1px 0 rgba(255,255,255,.9), inset 0 -1px 0 rgba(255,255,255,.3); }
+  .spk-glass .card-img-top { background: transparent; padding: 12px 12px 0; }
+  .spk-glass .card-footer { background: transparent; border-top: 0; }
+  /* readability first (Marek 2026-10-14): long text sits on a near-white pane, like the speaker pop-up's reading area,
+     and the company line goes darker than Bootstrap's muted grey */
+  .spk-glass .talk-content { background: rgba(247,247,250,.86); }
+  .spk-glass .card .meta { color: #3d3a40; }
+  .spk-glass .social-list a { color: #0a66c2; }   /* LinkedIn's own blue: the lighter theme blue is 2.5:1 on the glass */
+  /* LinkedIn as a frosted bubble on the headshot's rim (Marek 2026-10-20), on the event page's speaker cards and on the
+     talk pages. The headshot disks sit low in the square (centre 50% / 60%, radius ~36.5%), so 75% / 88% is the rim at
+     about five o'clock. Two LinkedIns: side by side, both lower right. Frosted white, the "in" in the brand colour. */
+  .spk-pic { position: relative; margin: 12px 12px 0; }
+  .spk-glass .spk-pic .card-img-top { padding: 0; }
+  .spk-li { position: absolute; left: 75%; top: 88%; transform: translate(-50%, -50%); width: 40px; height: 40px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; color: var(--brand); font-size: 1.05rem; text-decoration: none;
+    background: rgba(255,255,255,.81); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    border: 2px solid rgba(255,255,255,.95); box-shadow: 0 2px 10px rgba(0,0,0,.08); transition: background .2s; }
+  .spk-li.spk-li-left { left: 25%; }
+  .spk-li:hover, .spk-li:focus { background: rgba(255,255,255,.9); color: var(--brand); }
+  @media (max-width: 767.98px) { .spk-pic { margin: 8px 8px 0; } .spk-li { width: 34px; height: 34px; font-size: .92rem; } }
+  @media (max-width: 767.98px) {
+    .spk-glass .card { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(232,233,238,.66); border-radius: 20px;
+      box-shadow: 0 10px 26px rgba(30,15,40,.12), inset 0 1px 0 rgba(255,255,255,.9); }
+    .spk-glass .card-img-top { padding: 8px 8px 0; }
+    .spk-glass .talk-content { background: rgba(248,248,250,.92); }
+  }
+</style>
+
+
+<body>
+	<header id="header" class="header fixed-top">
+		<div class="branding">
+			<div class="container-fluid">
+				<nav class="main-nav navbar navbar-expand-lg">
+					<div class="site-logo"><a href="index.html">
+                        <!-- <img class="logo-icon" src="/assets/images/logo-white.svg?v=318fd0dbf1" alt="logo"></a> -->
+                    </div>
+
+					
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div id="navigation" class="navbar-collapse collapse  justify-content-lg-end me-lg-3">
+						
+						<ul class="nav navbar-nav">
+
+							<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#schedule">Schedule</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#speakers">Speakers</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#venue">Venue</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#sponsors">Sponsors</a></li>
+						</ul><!--//nav-->
+						
+					</div><!--//navabr-collapse-->
+
+				</nav><!--//main-nav-->
+
+			</div><!--//container-->
+		</div><!--//branding-->
+	</header><!--//header-->
+
+	
+	<div id="home" class="hero-block">
+		<div id="hero-carousel" class="hero-carousel carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+			<div class="carousel-inner">
+				
+				<div class="carousel-item tinted active" style="background:url('../photos/platformday-hero-2.webp?v=f3891cd2b3') no-repeat center; background-size: cover;"></div>
+				
+			</div>
+		</div>
+		<div class="container">
+			<div class="hero-text-block text-center" style="max-width: 100%;">
+<h1 class="logo retro mb-4"><img src="/assets/images/platformday_sticker.webp?v=51a79a5e1b" alt="PLATFORMday" style="height: 200px;" /></h1>
+				
+				<h2 class="text-white mb-3">Platform Engineering, DevEx and Infrastructure</h2>
+				<h3 class="text-white"><i class="far fa-calendar-alt me-2"></i>October 15, 2026 <i class="fas fa-map-marker-alt mx-2"></i>The Sunset Room, Austin, Texas, USA</h3>
+				<div class="hero-cta hero-cta-row">
+					
+					<ul class="social-list list-inline" style="margin:0;">
+						<li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/platformday/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a href="mailto:hello@platformday.com"><i class="fas fa-envelope fa-fw"></i></a></li>
+						<li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@platformday"><i class="fab fa-youtube fa-fw"></i></a></li>
+					</ul>
+					
+					<a class="btn btn-secondary btn-lg cta-right" href="https://www.youtube.com/playlist?list=PLH5qXlhFXjDA" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="white" style="vertical-align:middle;margin-right:6px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Playlist</a>
+					
+			    </div>
+				
+			</div><!--//hero-text-block-->
+		</div><!--//container-->
+
+	</div><!--//hero-block-->
+	
+
+	<div class="stats-block theme-bg-primary text-white py-4 text-center">
+		<div class="container">
+			<div class="row">
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Day</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						
+						
+						<div class="number">15</div>
+						<div class="unit">Speakers</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Track</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">110</div>
+						<div class="unit">Attendees</div>
+					</div><!--//item-->
+				</div><!--//col-->
+			</div>
+		</div><!--//container-->
+	</div><!--//stats-block-->
+
+
+<!-- CONTENT -->
+
+
+<style>
+  .talk-content .desc p,
+  .talk-content .desc li {
+    text-align: justify;
+    line-height: 1.75;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  .talk-content .desc {
+    padding-bottom: 0.25rem;
+  }
+  /* Phones: speaker card and abstract stack full width; justified text leaves rivers in a narrow column */
+  @media (max-width: 767.98px) {
+    .talk-content .desc p,
+    .talk-content .desc li { text-align: left; }
+    .talk-speaker .spk-pic { max-width: 320px; margin: 8px auto 0; }
+  }
+  /* Keynote / Workshop pill before the title, same as the schedule (index.html) */
+  /* AEO (2026-12-12): who, where and when in one plain line under the title; the video as a plain link under the player */
+  /* 2026-12-14: the line is hidden for people (the speaker card and the header already say it), still in the HTML for bots */
+  .aeo-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+  /* Long titles (2026-12-14): lines of even length instead of one full line and a leftover word or two, in a narrower
+     column; a very long title steps down a size, on phones a mid-length one too */
+  .talk-title { max-width: 920px; margin-left: auto; margin-right: auto; text-wrap: balance; line-height: 1.25; }
+  .talk-title.is-long { font-size: 1.9rem; }
+  @media (max-width: 767.98px) { .talk-title.is-mid { font-size: 1.6rem; } .talk-title.is-long { font-size: 1.45rem; } }
+  .talk-yt-link { display: inline-block; margin-top: .6rem; font-size: .85rem; font-weight: 600; color: var(--brand); text-decoration: none; }
+  .talk-yt-link:hover, .talk-yt-link:focus { color: #222; text-decoration: none; }
+  .kn-pill { display: inline-block; background: var(--brand); color: #fff; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: .45em; letter-spacing: .06em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; margin-right: 10px; vertical-align: middle; line-height: 1.4; }
+</style>
+
+<section id="speakers-section" class="speakers-section section spk-glass">
+  <div class="spk-aurora" aria-hidden="true"></div>
+  <div class="container">
+    <h1 class="section-heading talk-title is-mid text-center mb-4">Zero-Waste Compute: Turning Idle Workstations into a Private AI Cluster</h1>
+    <p class="talk-line aeo-hidden">Talk by Timothy Porter (Mod Tech Labs) at PLATFORMday Austin 2026 Q4, October 15, 2026, Austin.</p>
+    <div class="row">
+
+      <div class="col-12 col-md-4 col-lg-3 mb-4" style="align-self:start;">
+        <div class="card talk-speaker">
+          <div class="spk-pic"><img src="../speakers/Timothy Porter.webp?v=a56b1754f0" class="card-img-top rounded-0" alt="Timothy Porter"><a class="spk-li" target="_blank" rel="noopener" href="https://www.linkedin.com/in/timothymporter/?isSelfProfile=true" aria-label="Timothy Porter on LinkedIn"><i class="fab fa-linkedin-in"></i></a></div>
+          <div class="card-body">
+            <h5 class="card-title mb-2">Timothy Porter</h5>
+            <div class="card-text mb-3">
+              <div class="meta">Mod Tech Labs</div>
+            </div><!--//card-text-->
+          
+<details class="tx-fold" style="margin:.25rem .75rem .5rem;font-size:.75rem;color:#8a919c;"><summary style="cursor:pointer;opacity:.75;">Transcript</summary><div lang="en" style="max-height:20rem;overflow:auto;margin-top:.5rem;font-size:.85rem;line-height:1.55;"><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=0" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:00</a> I think you guys are all here for a really fun time. Is that? Some of you, okay. So, who here builds and works on platforms and who here works on individual systems? Or like how many of you guys are all the way down DevOps level or how many of you guys are all the way down in in sys admin and things like that? So, who's here sys admin side? Got some sys admin and then who is more on DevOps? And who here is just trying to learn more about how to make things all work together? Some people, okay, cool. What we're going to talk about is Noah, which is a networked opportunistic automation of hardware. And so the whole idea is and I don't know if you guys saw the Forbes article, the big problem that's now coming when everybody's either working on AI or if you're working on systems is not the fact that we can't get better tools or we can't make better tools, it's the fact that we can't process them or we can't harness them well enough. Being able to build tools is absolutely amazing and a lot of people are really good at that. That's actually where my background comes from. I spent my career in video games and movies. In video games, I was what was called a technical artist. So, I worked as an interdepartmental liaison between different teams. So, it means code would come in or maybe some designer would have a really amazing idea. We're going to do a 100-headed Hydra. That's a really great idea. The art teams over there, they're building anything other than drawing cats and everything like that. The design team, they're really happy if they could get that worked in.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=87" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">1:27</a> The engine team is sitting there going, hey, how do we get 100 heads on the screen? And where I would sit is I would sit as the speech in between the ivory tower going, hey, what's best for the game and how do we actually make these things get implemented? So, I would sit down with the engineering team and go, hey, cool, how many heads can we actually get on the screen at any individual time? Maybe it's 50, maybe it's 55, something like that. And then I would go back to the art team and go, hey, look, if I went ahead and I made a auto head generator where changes all the different you have eyebrows and different things like that would change. And then I went back to the team and go, hey, look, if we did this, what would that bridge look like? Would this make it easier? In the end, you would end up getting 85-95% of what everybody wanted, but what would you end up getting is a solution that actually works for the product in the production. So my whole focus was to act and build tools that would actually bridge all of the different gaps. In film, I worked as a pipeline technical director. So I worked on things like Alice in Wonderland Through the Looking Glass. I worked at Sony Pictures Imageworks. And my whole focus there was to help artists be able to go ahead and integrate what they were working on into their individual tools.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=156" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">2:36</a> And so my big focus, as you can tell, is being able to make it to where everybody can work together and we can use what we already have in a much more magnified fashion. What my company does is we still continue been working at this one for about six years. I'm the CTO there at Montek Labs. And what we do is we actually build workflows, processes, and pipelines. And we have a platform that mostly film studios, that's our biggest beachhead market that's on that. And they use us to build workflows and automated systems and things like that. We do have clients that are in medical, B2B to G, so we have clients that are government. And so what we did was we built this platform that made it easier for all of them to go ahead and stand up. So it is can be used as an orchestrator. It can also be a macro orchestrator. So it can sit on top top of things like Kubernetes and things like that. And then when our laptops go to sleep, nobody can see our talk.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=212" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">3:32</a> But its entire focus is how do we go ahead and make it easier for people to go ahead and build workflows, systems, being API first and different things like that. What we're talking about is utilization of that hardware that everyone has. I have a laptop in front of me that has a decent amount of compute and most other systems do. I see a decent amount of reclaimable hardware that's in front of me right now. So obviously, whenever you build a system and you build tools, they need a place to go ahead and process. You may have the luxury of having a giant farm. Most of the studios that we work at, they have render farms. They're a bunch of GPUs that kind of sit in a corner and different things like that. But they also have a decent amount of artists and they have these artist systems that somebody goes to a meeting, lunch, different things like that.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=260" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">4:20</a> How do you deal with that? How do you sit there and as a company go, hey look, we've spent $20,000 on every single artist computer, but they're only really there for eight hours a day. What can we do with that? And so that's where you end up looking at being able to go ahead and harvest all of those different processes. And once again, these aren't new ideas. It's just a new spin on it. How do you go ahead and do that in a secure fashion? How do you go ahead and maintain that? And then how do you put it all together? And like Pixar has one. They have Nimby, which is not my backyard. But there's a couple of different things and these are different ideas that you guys can take yourself that you'll end up liking on how to go ahead and implement it now that we have a decent amount of processing power to understand where processes should go. And I know it sounds a little weird, but we'll get into that in a second.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=307" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">5:07</a> So what's the big thing when we're talking about the cost of idle? At many of the different studios that we work at and film studios particularly, they're spending on average per year for about 20 artists and it's up costing them about half a million dollars in leftover compute where they have to either burst up into a cloud or they're going to be able to use AWS, Azure, something like that. If they're doing standard coding, maybe they're going into Cloud or different things like that and they're like, hey, I have all of these different capabilities. What do I do with them? What are the costs? The cost is longer time rental and everything that's in between. And then of course, we talked a little bit on this. Why not just do Cloud? Why not utilize Cloud GPUs and different things like that?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=349" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">5:49</a> Some of the big issues, I was actually at Sony at the time where there was the huge hack that ended up happening. There was leftover data information people went through. Everybody from social security numbers were taken out and then films and things like that. And while the industry doesn't run on the world of secrecy, they do like to keep their intellectual property hidden behind scenes because when you go ahead and you give away the ending to a movie, people don't go to it. And that's a huge thing. So if you can go ahead and instead, I've got all these idle computers and all these idle systems, I don't have to go to the cloud. I'm not worried about that data then possibly leaving as things are going along. So let's move on to the next one cuz that is always a big one. So the big core idea and like I said at the beginning of this, it's zero new hardware, zero data leaving the building. How do you go ahead and use what you already own when nobody's using it? So let's get into the big parts behind it.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=402" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">6:42</a> So the hard part, people come back. And this is something that when you build a system like this, it's really important. If somebody comes back to their desk and suddenly their entire system is taken over by a process, they're not going to be really happy. They're not going to be able to do whatever they were doing. A lot of times you have a 3D artist, they have a really good system. Maybe they're doing something in 3D Studio or Maya or they're doing an animation or something like that. When they come back, you have to be able to go ahead and give that back to them. So if the job slows down, people won't adopt it. They'll turn it off. They won't deal with it. They're going to throw it away. So how do you make it to where when you have to think artist, you're talking about literally people who and a lot of these people would prefer to be on a piece of paper to do their job. How do you get them to adopt something that's so massively technological, but at the same time is seamless and hides in the background so that they can actually enjoy the benefits of it, but at the same time they don't have to worry about how it happens or how it's implemented. So it has to be a very slick kind of system. And so what it takes is you have to be able to detect them coming back and you have to be able to go ahead and evict that work, save that work, and deal with that work whenever they go ahead and they do that. So system goes idle and we have a couple of different ways that we check and we understand how the system is idle. One of the big things, obviously if nobody's done keyboard in a while, you can also look at people's their calendars and go hey look, we know this person's going to be out. Maybe if they've been sick for the last couple of days, you can have a couple of different ways that you can deal on that. Because the last thing that you want to do is if somebody's just gone away for a 30-minute meeting,</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=495" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">8:15</a> you put a really big workload on there because it takes a considerable amount of time to go ahead and evict it. And not only that, the possibility of somebody coming back for a meeting or maybe they just went to the restroom and then you doing that, then you lose that work. And it's not to say that you can't re-queue that or deal with that some other way, it's just really inefficient when it comes to actually dealing with a massive amount of data as things are going around. So, you don't want to lose work, don't want to deal with that. The architecture and this is something that you end up looking at. The way that we deal with orchestration, and I think every group should start looking at it in a different way, is you want to understand what the capabilities of each one of the systems are. And the reason of that is not just so that you don't over-provision whatever server that you're going to, it's so that you can also understand as you're doing these workstations that when you need to go down to scheduling an orchestration or job queue as you're going along, you know what your evict time is, you know how much RAM, CPU, GPU. Maybe, and this happens really often, uh a lot of different companies and we were just actually in Amsterdam recently, HP and NVIDIA sent us there to go ahead and give some talks on this. HP is seeing a number of different companies that are reducing the purchases of their laptops.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=567" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">9:27</a> And it's not just because the cost has gone up, it's also because every single one of them goes, hey, you know what? We over-provisioned the last time. We bought way too much hardware for these different groups and they're not utilizing it. We're not seeing a true ROI for giving somebody an $8,000 laptop versus a $4,000 laptop. So, in situations like that, you want to be able to go ahead and go, hey, look, actually you didn't over-provision, you perfectly provisioned. And the reason why you perfectly provisioned is I can give you this data and information. This says that while they're gone, they can run this very massive workload. They can run these processes and even that over weekends and everything like that. And then that makes it to where it's a lot easier for companies to go ahead and swallow, and it's a nicer experience for everyone that's involved. If you're a 3D artist and you're like, hey, we're seeing a $4,000 laptop, I'm talking about in pro level when you're talking about the GPU that you get on that, it's not as nice as an $8,000 laptop is. So they can sit there and then go, hey, look, they get something that is a much nicer experience for them. And then on the flip side, the company can go, hey, actually, I keep doing this. Go to sleep. Hey, actually, this is actually a really good thing for them to go ahead and use this processing that's over. So being able to go ahead and look at the different servers and processes and hardware that you have, and then being able to go ahead and tie them up with each other. So what you do on one side is you actually profile all of your systems. You know what your system's capable of. And on the other side, you take all of the processes that are going through, you run some simulated benchmarks on that. And then between the</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=660" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">11:00</a> two of them, you can much more intelligently schedule and process and orchestrate between the two of them. We have that as an go a little bit further back. We have Mod CE, which is coming out, which are core system that is under Apache license. So you guys can all pick it up and it all has that capability and Noah and all this other stuff that's on it that I've kind of talked about that's in there. So wonderful picture of it running through all the computers. And you can envision yourself in here. Let's be honest. Being able to go ahead and say, hey, someone's tucked away, this laptop isn't being utilized, and then everything in between gets run and done faster. So how do we talk about pausing and rescheduling? And this is two different sides. Once again, we already talked about this is how you ensure that you're doing the orchestration intelligently. You're sending it to the right place. And then when it gets to eviction kind of setup, this is where stuff gets a little bit nasty. Being able to understand you have to be intelligent about checkpointing, about preempting. Hey, this person, actually when they come back, they're wanting to run and gone. They want to go immediately versus some other groups where they come back to their laptop in 30 second wait isn't such a big deal for them because they're just doing something like reading emails or something like that.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=729" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">12:09</a> And so we have different capabilities. You can slide that up and down based on that individual user. So it ends up learning based on past processes of what they've done and what their needs are and how they utilize their needs and things like that. So Noah can jump up and down. And do Once again, this is not Like I said, this is not new ideas or anything like that. It's just really fun tricks and tips when you're talking about how do I make something that's supposed to be hidden behind the scenes that people really get a whole bunch of use out of it, but if I screw it up, they're never going to touch it. And it's always fun little dance and kind of game that's on that. And the other thing, and this is where kind of stuff happens, and we talked about this a little bit, is you want to be able to intelligently migrate these jobs. And so Once again, and this doesn't have to be like just an AI workload. This can be any style of processes. We do everything from image processing, photogrammetry, 3D scan stuff, whatever a company really needs to utilize and they need to do. As long as you can deal with that intelligently and you can re queue Yeah, I said it right the first time. The data as it's going along is really good. If anybody hasn't played with If you're doing a Windows setup, WSL is super cool. Its eviction is actually faster than Docker and Docker Desktop. It also allows for the reclaiming of storage. If anybody Has anybody played with WSL and how it deals with storage and things like that? It's horrible. And we have a decent amount of companies that are Windows first, but all their processes are either on Linux or they need to be able to go ahead and do processes that are through a Linux command prompt and things like that. So they are using WSL and we're pushing</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=821" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">13:41</a> them over to WSL C because it's like a Docker container, but it actually has a number of different capabilities. Right now, there's a couple of things that are missing if anybody hasn't played with it yet, including you can you can't bifurcate GPUs. So it sends all the GPUs through, but it's going to get better. But that's definitely one way to go ahead and if you're in a Windows environment, build a native application to go ahead and allow for eviction easier and faster. And we're talking about it's like 10x faster and I'm just going to pop my peas the whole time. 10x faster. And this is something we talked a little bit about, and this is the aware scheduling. And it doesn't necessarily have to be just GPU aware. This is a little bit of an older deck on ours. It can be any process aware. And this is the understanding that this specific process and if you do enough simulated runs, this is where stuff gets really fun. You can deal with things in the fourth dimension. You start dealing with time. So you can start doing like batch processes on entire systems. Go, hey look, based on this specific process that we have, I can run a non-contentious process over top of it.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=886" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">14:46</a> If I have a a process timeline and there's a RAM hit that happens here and I have another one where the RAM hit happens at the very beginning because it does like a a data pull and then it does a drop or maybe that's just an API call. You can end up batching all of this data together and then either A, if they're the same and maybe there's a RAM hit that happens and then there's another one that happens about the same time, you can do an offset and different things like that. So being able to understand as you're doing this and where you're going to go ahead and once again, schedule matching, where the idle detection is going and then of course at the very end, where the available workstations are. If you do and really intelligent, now I was actually talking with a group around this. I know some of you guys are really excited about IPv6. You can do tail net on top of that and there's an open source version of tail net called head scale that you can utilize. And then that allows you to go ahead and hook all of the different systems and femoral what are called magic IP addresses. And so then if you're doing like Docker containers that are bouncing around wherever they are, guess what? That Docker container, even if it's on my laptop, your laptop, his laptop or something like that, they can get the same magic IP address, which then allows you to go ahead and route things like API calls back and things like that because you need a push pull that's on that, right? And so you know when it goes over here, that just gets the magic IP address update. And then in front of it, you don't end up having to do something like metal LB or things like that and exhaust all of your open IP addresses and things like that.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=969" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">16:09</a> Really fun way of dealing with. So and this is the biggest thing that I've been dealing with a lot lately and it's not just on on my individual processing. It's also been on studios. Keeping data in house has been a huge issue and I don't know how many people are working either DOD government sector or anything like that. Are you having fun with some of the new let's push CMMC, let's pull back CMMC and then the new ephemeral. Yeah, okay, I can got I have a nasty nod. Nasty nod, I'll take it. And the bigger problem if anybody does anything that involves government AI or anything that can even be construed as possibly government and AI. If you're working on something like Claude or anything like that, it'll kick it out immediately. You can't get any of that processing done and different things like that. So keeping that data in the house, not just because it's a really good idea, may be a requirement.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=1026" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">17:06</a> A really fun way if you guys are doing a lot of LLM work, once you have one of these kind of Noah setups and you have all of these LLMs that are turning on and off or these processes that are turning on and off, putting switch yard in front is actually really helpful so you can use Claude and then you can tell it, hey, I need you to create these lanes based off of these processing capabilities and so you can be like AI of my Mac and then I have I have HP laptop over there. I got a Windows book and different things like that. And so each one of those may have either a different large language model on it or maybe they have the same large language model but they have different GPU capabilities. One of them's got a giant GPU so it goes faster and things like that. And so what you can do is then talk to Claude and then hand off to all of these different lanes and then each one of those can be sub workers. And then what also becomes really cool if you use that Telnet solution, you can do what's called dual homing so you can have a secondary Telnet that handles to I don't know if you have a static IP address or maybe you have a a VM that's hanging out in like AWS or something like that and so then you can take your laptop anywhere.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=1091" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">18:11</a> So I could go ahead and hook into my cluster that's all the way over there and since it's over Telnet, it's over a secure connection which you can add all of this and so it becomes all of my cluster on the road kind of capabilities. And then you get a lot more fun. One of the things faster, and then what is in house has a little bit different answers and things like that and ideas. Results, some of the stuff that we talked about, and this has to do more with the processing capabilities and proof points of being able to go ahead and intelligently schedule. We're seeing companies finding about 2.6 times processing throughput. So if you had a cluster and you're doing your processes and everything's cool and it's good to go, and then you start going ahead and using this idle harvesting, we're seeing what is about 60% fewer servers. So if you had a data center of 10 servers, you can get down to a data center of about four servers because you're utilizing all the idle compute that is on everybody's laptops and servers and desktops and systems and things like that. Once again, your mileage may vary because if you don't have a lot of very powerful computers in your company, then your workloads will end up having to change.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=1162" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">19:22</a> But so a lot of the lessons learned, and this is one of those big things, and I I said this at the very beginning, my entire industry push and the things I've done for my entire career has really revolved around user trust. If people don't trust the tools that you're building, they don't like the tools you're building, they're not going to use the tools. They're not going to enjoy it. They're not going to have any fun with it. And then everything ends up becoming one of these kind of situations where they just uninstall it. And if you don't just don't build it right, it's going to be an issue. And so what I would recommend for everybody who wants to build a tool set like this or wants to use ours and build on top of it, once again, Apache license, have fun, don't care. You want to focus on scalability. It's going to react to the end user and it's not going to be hard set. Don't hard code how long it takes to evict a process. Start learning from what that individual is and doing fun things. Re-rankers, I heard Jeb earlier.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=1219" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">20:19</a> Yeah, Jeb's a wonderful tool to add into that if you want to do re-ranking tools and systems and and things like that once it it's not on prim yet, right? No. So, when it becomes on prim, you want chip. Good answer. Good answer. Super fast. But having a good re-ranker in there and that understanding based off of these and these processes, that's a good answer for you. Checkpointing is really important. You don't want to get a process where somebody who was supposed to be on vacation for two weeks and suddenly they were called in and then you're like that was a two-week process and now it's dead. And so being able to go ahead and checkpoint that and then bring it back, super important. And then this is where stuff it's a double-edged sword. It's kind of like JavaScript, heterogeneous hardware.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=1264" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">21:04</a> I love it. I think it's great because you can utilize the power Rockchip actually have better solutions when it comes to raw data throughput versus an NVIDIA CUDA process which has a lot better when it comes to high memory process and of course their CUDA cores end up scaling up faster. So, there's every one of these different processes. Maybe you have a an Apple a Mac Pro with all of these different capabilities. You can utilize them intelligently as long as you build the scripts, the code, and all the parts and pieces that are part of it in a smart manner and then it ends up becoming exactly what you need out of it. But once again, double-edged sword. You have to build it. Our tool which like I said is core, the C version has the ability to help you with cross compilation. We've worked with AMD, Intel, and NVIDIA very specifically to make sure that whatever accelerator that you have and we're starting to work with RISC-V companies and things like that and we'll be adding in more of those abilities as it goes along can do this cross compilation because I think a a good coder who knows how to code in CUDA and isn't so good in Rockchip or isn't so good in Arc shouldn't be left out of being able to build some really amazing tools because the company that they're at is a Rockchip AMD GPU company as well. Being able to go ahead and have these heterogeneous architectures is extremely important especially as kind of dealing with the RAMpocalypse or whatever we want to call it.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/F0GL76suinQ?t=1350" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">22:30</a> There's that. Okay. So, thank you guys so much. Of course, always take a look. Don't just audit your GPU hours. Just audit any leftover compute that's on there. And then, of course, have a lot of fun and then download our community edition. We are going under the It's almost out. It is going under the ASWF, which is part of the Linux Foundation. So, that's the Academy Software Foundation. So, that's where like Disney and people like that cuz we're like I said, media entertainment, we chat market. So, that's where we're going to be first. But once again, entirely free. Follow us, everything like that should be out in the next couple of days. Thanks.</p></div></details>
+</div><!--//card-->
+          
+        </div><!--//card-->
+      </div><!--//col-->
+
+      <div class="col-12 col-md-8 col-lg-9 mb-4">
+        <div class="card talk-content">
+          <div class="card-body">
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Abstract</h5>
+                <p><p>Most studios and engineering teams own a fleet of powerful GPU workstations that sit idle every night and weekend, then rent cloud GPUs for their AI pipelines. At MOD we are building NOAH, a coming feature that quietly harvests that idle capacity:</p>
+<ul>
+<li>it runs AI jobs on a desk machine while nobody is using it;</li>
+<li>it steps aside the moment its owner comes back;</li>
+<li>
+<p>it keeps every job and every byte of data inside the company's own walls.
+This talk shares what we have learned so far:</p>
+</li>
+<li>
+<p>Defining "idle" was hard. Our first version mistook our own background services for a user's workload, so it never harvested anything.</p>
+</li>
+<li>The owner must always win. Jobs pause first, then are evicted and requeued. Courtesy evictions must never count as job failures.</li>
+<li>One unreachable server must not trigger a fleet-wide shutdown. We learned this when a routine restart made every machine stop its own models.</li>
+<li>Windows needs a lighter runtime. Docker Desktop is too heavy to leave running on an artist's machine, so we are building on Microsoft's new WSL containers, which became generally available this fall.
+They start only when a job runs and disappear when it's done.
+You'll leave with a practical checklist for harvesting idle compute safely: presence detection, preemption, scheduling, network lockdown and proving where your data went.</li>
+</ul></p>
+              </div>
+              
+              
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Bio</h5>
+                <p><p>Timothy Porter is the Founder/CTO of MOD Tech Labs, which builds MOD: a platform for running AI and media pipelines on infrastructure a company owns and controls, on-prem, air-gapped or in its own cloud. He's spent 20 years in the Media and Entertainment industry working on video games and film for everyone from Gameloft to Sony Pictures Imageworks. He focuses on making mixed GPU fleets, from data-center cards to idle workstations, behave like one private, auditable compute platform.</p></p>
+              </div>
+              
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Slides</h5>
+                <a class="btn btn-primary" href="slides/Timothy_Porter_Mod_Tech_Labs_ZeroWaste_Compute_Turning_Idle_Workstations_into_a_Private_AI_Cluster.pdf?v=72356653a7" download="Timothy Porter - PLATFORMday Austin 2026 Q4.pdf">Download slides</a>
+              </div>
+              
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Video</h5>
+                
+                <div class="" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                  
+                  <button type="button" aria-label="Play video"
+                    data-src="https://www.youtube-nocookie.com/embed/F0GL76suinQ?autoplay=1"
+                    onclick="var f=document.createElement('iframe');f.src=this.dataset.src;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.style.cssText='position:absolute;top:0;left:0;width:100%;height:100%;border:0;';this.replaceWith(f);"
+                    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#000 url('https://i.ytimg.com/vi/F0GL76suinQ/hqdefault.jpg') center/cover;">
+                    <svg width="68" height="48" viewBox="0 0 68 48" aria-hidden="true"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.3 13 .3 24 .3 24s0 11 1.2 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.7 35 67.7 24 67.7 24s0-11-1.2-16.3z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+                  </button>
+                </div>
+                <a class="talk-yt-link" href="https://youtu.be/F0GL76suinQ" target="_blank" rel="noopener">Watch on YouTube</a>
+              </div>
+              
+
+          </div><!--//card-->
+          <div class="card-footer text-muted">
+          </div>
+        </div><!--//card-->
+      </div><!--//col--> 
+
+    </div><!--//row-->
+  <div class="text-center mt-4 mb-2">
+    <a class="btn btn-secondary btn-lg" href="./">Full lineup and tickets</a>
+  </div>
+  </div><!--//container-->
+
+</section><!--//speakers-section-->
+
+
+
+<section id="sponsors-section" class="sponsors-section section">
+  <div class="container">
+    <h3 class="section-heading text-center mb-3">Sponsors &amp; Partners</h3>
+    <div class="section-intro text-center single-col-max mx-auto mb-5">Want to become a sponsor? Get in touch!</div>
+    <div class="row logos justify-content-center">
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://reliaburger.com/" target="_blank"><img src="../sponsors/reliaburger.webp?v=6b7d053a1c" style="--trim:7%" alt="Reliaburger"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.hockeystick.show" target="_blank"><img src="../sponsors/hockeystick.webp?v=8d7e53436f" style="--trim:16%" alt="Hockeystick"></a></div>
+      
+    </div><!--//row-->
+    <div class="sponsors-cta text-center pt-5">
+<div class="lead-scope">
+<div class="text-center">
+  <button class="btn-lead" id="lead-toggle" type="button" onclick="leadToggle()" aria-expanded="false" aria-controls="lead-panel">
+    Become A Sponsor
+    <span class="btn-lead-icon" aria-hidden="true">
+      <svg class="btn-lead-chevron" width="17" height="10" viewBox="0 0 14 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1,1 7,7 13,1"/></svg>
+    </span>
+  </button>
+</div>
+<div class="lead-panel" id="lead-panel">
+  <div class="lead-inner">
+    <form id="lead-form" novalidate>
+      <div class="lead-title">Let's talk!</div>
+      <div class="lead-sub">We'll email you and share prospectuses for relevant events.</div>
+      <div class="lead-grid">
+        <label class="lead-field"><span>Name</span><input type="text" name="name" autocomplete="name" required maxlength="80"></label>
+        <label class="lead-field"><span>Company</span><input type="text" name="company" autocomplete="organization" required maxlength="120"></label>
+        <label class="lead-field lead-field-wide"><span>Work email</span><input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+      </div>
+      <div class="lead-group" data-group="interests">
+        <div class="lead-group-label">We'd like to <em>(one or more)</em></div>
+        <div class="lead-chips">
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Sponsor"><span>Sponsor</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Host"><span>Host</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Partner"><span>Partner</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick at least one</div>
+      </div>
+      <div class="lead-group" data-group="brands">
+        <div class="lead-group-label">Conferences <em>(one or more)</em></div>
+        <div class="lead-chips">
+          
+          <label class="lead-chip lead-chip-platformday"><input type="checkbox" name="brands" value="PLATFORMday" checked><span>PLATFORMday</span></label>
+          
+          <label class="lead-chip lead-chip-llmday"><input type="checkbox" name="brands" value="LLMday"><span>LLMday</span></label>
+          
+          <label class="lead-chip lead-chip-sreday"><input type="checkbox" name="brands" value="SREday"><span>SREday</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick at least one</div>
+      </div>
+      <div class="lead-group" data-group="regions">
+        <div class="lead-group-label">Regions <em>(one or more)</em></div><div class="lead-chips">
+          
+          <label class="lead-chip"><input type="checkbox" name="regions" value="US" checked><span>US</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="regions" value="UK"><span>UK</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="regions" value="EU"><span>EU</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="regions" value="ASIA"><span>ASIA</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="regions" value="Middle East & Africa"><span>Middle East & Africa</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="regions" value="LATAM"><span>LATAM</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick at least one</div>
+      </div>
+      <div class="lead-group" data-group="budget">
+        <div class="lead-group-label">Budget</div>
+        <div class="lead-chips">
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="No budget"><span>No budget</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="Under $1K"><span>Under $1K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$1K-5K"><span>$1K-5K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$5K-10K"><span>$5K-10K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$10K-25K"><span>$10K-25K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$25K+"><span>$25K+</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick one</div>
+      </div>
+      <div class="lead-group lead-consent" data-group="consent">
+        <label class="lead-consent-label"><input type="checkbox" name="consent" value="yes" required><span>I agree to share all the information above with the organizer</span></label>
+        <div class="lead-group-hint">Required</div>
+      </div>
+      
+      <div class="lead-hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="lead-actions">
+        <button type="submit" class="btn btn-lead-send btn-lg" id="lead-submit">Send</button>
+        <a href="mailto:hello@platformday.com?subject=We%27d%20like%20to%20sponsor" class="lead-mailto-link" id="lead-mailto">use mailto instead</a>
+        <div class="lead-error" id="lead-error" hidden></div>
+      </div>
+    </form>
+    <div class="lead-done" id="lead-done" hidden></div>
+  </div>
+</div>
+</div>
+<style>
+.lead-scope { --lead-accent: #E2971D; --lead-accent-hover: #c9841a; --lead-accent-rgb: 226,151,29; --lead-pill-text: #E2971D; }
+.btn-lead {
+  display: inline-flex; align-items: center; gap: 12px;
+  background: #EC645E; color: #fff; border: none; border-radius: 999px;
+  padding: 13px 34px; font-family: 'Montserrat', sans-serif; font-size: 1.14rem; font-weight: 600;
+  letter-spacing: .01em; cursor: pointer; box-shadow: 0 4px 20px rgba(0,0,0,.07);
+  transition: background .2s, transform .1s, box-shadow .2s;
+}
+.btn-lead:hover  { background: #e73830; box-shadow: 0 4px 18px rgba(236,100,94,.35); }
+.btn-lead:active { transform: scale(.97); }
+.btn-lead-icon { display: flex; align-items: center; flex-shrink: 0; }
+.btn-lead-chevron { transition: transform .3s ease; }
+.btn-lead.open .btn-lead-chevron { transform: rotate(180deg); }
+.lead-panel { overflow: hidden; max-height: 0; transition: max-height .585s cubic-bezier(.4,0,.2,1); }
+.lead-inner {
+  background: #fff; color: #111; border: 1px solid #eee; border-radius: 16px; margin: 20px auto 0; padding: 36px 40px;
+  max-width: 700px; text-align: left; box-shadow: 0 4px 20px rgba(0,0,0,.07);
+}
+.lead-title { font-family: 'Montserrat', sans-serif; font-size: 1.1rem; font-weight: 700; color: #111; margin-bottom: 2px; }
+.lead-sub { font-size: .9rem; color: #555; margin-bottom: 22px; }
+.lead-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; margin-bottom: 20px; }
+.lead-field { display: block; margin: 0; }
+.lead-field-wide { grid-column: 1 / -1; }
+.lead-field > span { display: block; font-size: .8rem; font-weight: 600; color: #333; margin-bottom: 5px; letter-spacing: .02em; }
+.lead-field input {
+  width: 100%; border: 1px solid #ddd; border-radius: 10px; padding: 11px 14px; font-size: 1rem; color: #111;
+  background: #fff; outline: none; transition: border-color .2s, box-shadow .2s;
+}
+.lead-field input:focus { border-color: var(--lead-accent); box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.15); }
+.lead-field input.is-invalid { border-color: #EC645E; }
+.lead-group { margin-bottom: 18px; }
+.lead-group-label { font-size: .8rem; font-weight: 600; color: #333; margin-bottom: 8px; letter-spacing: .02em; }
+.lead-group-label em { display: none; font-style: normal; font-weight: 400; color: #888; }
+.lead-group.is-invalid .lead-group-label em { display: inline; }
+.lead-group-hint { display: block; visibility: hidden; font-size: .8rem; line-height: 1.2; min-height: 1.2em; color: #c0392b; margin-top: 6px; }
+.lead-group.is-invalid .lead-group-hint { visibility: visible; }
+.lead-group.is-invalid .lead-chip span { border-color: #EC645E; }
+.lead-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.lead-chip { position: relative; margin: 0; cursor: pointer; }
+.lead-chip input { position: absolute; opacity: 0; width: 0; height: 0; }
+.lead-chip span {
+  display: inline-block; padding: 8px 16px; border-radius: 999px; border: 1px solid #ddd;
+  background: #f0f0f0; color: #555; font-size: .9rem; font-weight: 600; user-select: none;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.lead-chip:hover span { border-color: var(--lead-accent); }
+.lead-chip input:checked + span { background: var(--lead-accent); border-color: var(--lead-accent); color: #fff; }
+.lead-chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-consent-label { display: flex; align-items: flex-start; gap: 10px; margin: 0; cursor: pointer; font-size: .9rem; color: #333; }
+.lead-consent-label input { appearance: none; -webkit-appearance: none; width: 18px; height: 18px; margin-top: 2px; flex-shrink: 0; border: 2px solid #bbb; border-radius: 4px; background: #fff; cursor: pointer; }
+.lead-consent-label input:checked { background: var(--lead-accent) url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M2 6.5l2.5 2.5L10 3.5'/%3E%3C/svg%3E") center / 12px 12px no-repeat; border-color: var(--lead-accent); }
+.lead-consent-label input:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-group.is-invalid .lead-consent-label { color: #c0392b; }
+/* conference chips wear their own brand colours */
+.lead-chip-sreday input:checked + span { background: #713660; border-color: #713660; color: #fff; }
+.lead-chip-sreday input:focus-visible + span { box-shadow: 0 0 0 3px rgba(113,54,96,.3); }
+.lead-chip-platformday input:checked + span { background: #E2971D; border-color: #E2971D; color: #fff; }
+.lead-chip-platformday input:focus-visible + span { box-shadow: 0 0 0 3px rgba(226,151,29,.35); }
+.lead-hp { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+.lead-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 6px; }
+.btn-lead-send { min-width: 140px; background: var(--lead-accent); color: #fff; border: none; }
+.btn-lead-send:hover, .btn-lead-send:focus { background: var(--lead-accent-hover); color: #fff; }
+.btn-lead-send[disabled] { opacity: .65; cursor: default; }
+.lead-mailto-link { font-size: .9rem; color: #888; text-decoration: none; }
+.lead-mailto-link:hover, .lead-mailto-link:focus { color: #555; text-decoration: underline; }
+.lead-error { font-size: .9rem; color: #c0392b; }
+.lead-error a { color: var(--lead-accent); font-weight: 600; }
+.lead-done { font-size: 1rem; color: #111; line-height: 1.6; }
+.lead-done strong { font-family: 'Montserrat', sans-serif; }
+@media (max-width: 575.98px) {
+  .lead-inner { padding: 26px 20px; }
+  .lead-grid { grid-template-columns: 1fr; }
+}
+/* ── dark variant for event pages (white page background) ── */
+.lead-inner { background: #1a1a1a; color: #f2f2f2; border: 1px solid #2a2a2a; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+.lead-title { color: #fff; }
+.lead-sub { color: #cfcfcf; }
+.lead-field > span, .lead-group-label { color: #e6e6e6; }
+.lead-group-label em { color: #b5b5b5; }
+.lead-field input { background: #e9e9e9; border-color: #e9e9e9; color: #111; }
+.lead-field input:focus { border-color: var(--lead-accent); box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-field input.is-invalid { border-color: #EC645E; box-shadow: 0 0 0 2px rgba(236,100,94,.35); }
+.lead-chip span { background: #3a3a3a; border-color: #4d4d4d; color: #f2f2f2; }
+.lead-chip:hover span { border-color: var(--lead-accent); }
+.lead-chip input:checked + span { background: var(--lead-accent); border-color: var(--lead-accent); color: #fff; }
+.lead-chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.4); }
+.lead-chip-llmday input:checked + span { background: #26986A; border-color: #26986A; color: #fff; }
+.lead-chip-sreday input:checked + span { background: #713660; border-color: #713660; color: #fff; }
+.lead-chip-platformday input:checked + span { background: #E2971D; border-color: #E2971D; color: #fff; }
+.lead-group.is-invalid .lead-chip span { border-color: #ff8a80; }
+.lead-group-hint, .lead-error { color: #ffb3ad; }
+.lead-error a { color: #f0b95a; }
+.lead-consent-label { color: #f2f2f2; }
+.lead-consent-label input { border-color: #777; background: #e9e9e9; }
+.lead-consent-label input:checked { background: var(--lead-accent) url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M2 6.5l2.5 2.5L10 3.5'/%3E%3C/svg%3E") center / 12px 12px no-repeat; border-color: var(--lead-accent); }
+.lead-group.is-invalid .lead-consent-label { color: #ffb3ad; }
+.lead-mailto-link { color: #cfcfcf; }
+.lead-mailto-link:hover, .lead-mailto-link:focus { color: #fff; }
+.lead-done { color: #f2f2f2; }
+/* "No budget" switches the Sponsor chip off (hint on hover) */
+.lead-chips .lead-chip.is-off { cursor: not-allowed; }
+.lead-chips .lead-chip.is-off span { opacity: .4; border-style: dashed; }
+.lead-chips .lead-chip.is-off span, .lead-chips .lead-chip.is-off:hover span { border-color: #999; }
+.lead-chip.is-off::after {
+  content: attr(data-hint); position: absolute; left: 0; bottom: calc(100% + 6px); z-index: 5;
+  background: var(--lead-accent); color: #fff; font-size: .78rem; font-weight: 600; white-space: nowrap;
+  padding: 5px 10px; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.18);
+  opacity: 0; pointer-events: none; transition: opacity .15s;
+}
+.lead-chip.is-off:hover::after { opacity: 1; }
+</style>
+<script>
+var LEAD_FORM_URL = "https://script.google.com/macros/s/AKfycbxq_ZaBpS3C0vp9OIGZz3VboGh83sgfW9D-nTF3s_8HSmdWICh268bXqmTpsgOV8CslDw/exec";
+var LEAD_BRAND    = "platformday";
+var LEAD_MAILTO   = "mailto:hello@platformday.com";
+
+function leadFit() {
+  var btn = document.getElementById('lead-toggle'), panel = document.getElementById('lead-panel');
+  if (btn.classList.contains('open')) panel.style.maxHeight = panel.scrollHeight + 'px';
+}
+function leadToggle() {
+  var btn = document.getElementById('lead-toggle'), panel = document.getElementById('lead-panel');
+  var open = btn.classList.toggle('open');
+  panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0';
+  btn.setAttribute('aria-expanded', String(open));
+  if (open) setTimeout(function() {
+    var first = panel.querySelector('input[name="name"]');
+    if (first && !first.disabled) first.focus({ preventScroll: true });
+  }, 600);
+}
+window.addEventListener('resize', leadFit);
+// Open (never close) the panel - used when the visitor arrives via the navbar "Sponsor" link or #sponsor
+function leadOpen() {
+  if (!document.getElementById('lead-toggle').classList.contains('open')) leadToggle();
+}
+if (location.hash === '#sponsors') document.addEventListener('DOMContentLoaded', leadOpen);
+window.addEventListener('hashchange', function() { if (location.hash === '#sponsors') leadOpen(); });
+document.querySelectorAll('a[href="#sponsors"]').forEach(function(a) {
+  a.addEventListener('click', function() { setTimeout(leadOpen, 0); });
+});
+
+function leadCollect(form) {
+  var fd = new FormData(form);
+  return {
+    name:      (fd.get('name') || '').trim(),
+    email:     (fd.get('email') || '').trim(),
+    company:   (fd.get('company') || '').trim(),
+    interests: fd.getAll('interests'),
+    brands:    fd.getAll('brands'),
+    regions:   fd.getAll('regions'),
+    budget:    fd.get('budget') || '',
+    consent:   fd.get('consent') === 'yes',
+    website:   fd.get('website') || '',
+    brand:     LEAD_BRAND,
+    page:      location.href
+  };
+}
+function leadInterestPhrase(d) {
+  var map = { Sponsor: 'Sponsoring', Host: 'Hosting', Partner: 'Partnering' };
+  var parts = d.interests.map(function(i) { return map[i] || i; });
+  return parts.length ? parts.join(' and ') : 'Sponsoring';
+}
+function leadMailto(d) {
+  var subject = (d.company || 'Sponsorship inquiry') + (d.brands.length ? ' <> ' + d.brands.join(', ') : '');
+  var body = 'Hi Mark,\n\n' + d.name + ' from ' + d.company + ' would like to learn more about ' + leadInterestPhrase(d) + ':\n\n' +
+             '- Name: ' + d.name + '\n- Email: ' + d.email + '\n- Company: ' + d.company + '\n' +
+             '- Conferences: ' + d.brands.join(', ') + '\n- Regions: ' + d.regions.join(', ') + '\n- Budget: ' + d.budget + '\n\nThanks!';
+  return LEAD_MAILTO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+}
+function leadValidate(form, d) {
+  var firstBad = null;
+  ['name', 'email', 'company'].forEach(function(k) {
+    var el = form.elements[k];
+    var bad = !d[k] || (k === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d[k]));
+    el.classList.toggle('is-invalid', bad);
+    if (bad && !firstBad) firstBad = el;
+  });
+  ['interests', 'brands', 'regions', 'budget', 'consent'].forEach(function(k) {
+    var group = form.querySelector('.lead-group[data-group="' + k + '"]');
+    var bad = Array.isArray(d[k]) ? d[k].length === 0 : !d[k];
+    group.classList.toggle('is-invalid', bad);
+    if (bad && !firstBad) firstBad = group.querySelector('input');
+  });
+  if (firstBad) firstBad.focus({ preventScroll: true });   // mark + focus, but never scroll the page
+  leadFit();
+  return !firstBad;
+}
+function leadShowError(msg, d) {
+  var err = document.getElementById('lead-error');
+  err.innerHTML = msg + ' <a href="' + leadMailto(d) + '">Email us directly</a> instead.';
+  err.hidden = false;
+  leadFit();
+}
+// "No budget" = no sponsorship: untick + switch off the Sponsor chip, back on for any real budget
+function leadBudgetGate(form) {
+  var b = form.querySelector('input[name="budget"]:checked');
+  var none = !!b && b.value === 'No budget';
+  var sp = form.querySelector('input[name="interests"][value="Sponsor"]');
+  if (!sp) return;
+  if (none) sp.checked = false;
+  sp.disabled = none;
+  var chip = sp.closest('.lead-chip');
+  chip.classList.toggle('is-off', none);
+  if (none) chip.setAttribute('data-hint', 'no budget = no sponsorship'); else chip.removeAttribute('data-hint');
+}
+// Clear a group's "pick at least one" marker as soon as something is picked
+document.getElementById('lead-form').addEventListener('change', function(ev) {
+  var group = ev.target.closest('.lead-group');
+  if (group) group.classList.remove('is-invalid');
+  if (ev.target.classList) ev.target.classList.remove('is-invalid');
+  if (ev.target.name === 'budget') leadBudgetGate(this);
+  leadFit();
+});
+document.getElementById('lead-form').addEventListener('submit', function(ev) {
+  ev.preventDefault();
+  var form = this, d = leadCollect(form);
+  var err = document.getElementById('lead-error'); err.hidden = true;
+  if (!leadValidate(form, d)) return;
+  if (!LEAD_FORM_URL) { location.href = leadMailto(d); return; }   // endpoint not configured yet
+  var btn = document.getElementById('lead-submit');
+  btn.disabled = true; btn.textContent = 'Sending...';
+  var ctrl = ('AbortController' in window) ? new AbortController() : null;
+  var timer = ctrl ? setTimeout(function() { ctrl.abort(); }, 12000) : null;
+  fetch(LEAD_FORM_URL, { method: 'POST', body: JSON.stringify(d), signal: ctrl ? ctrl.signal : undefined })
+    .then(function(r) { return r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)); })
+    .then(function(res) {
+      if (!res || !res.ok) throw new Error((res && res.error) || 'rejected');
+      var first = d.name.split(/\s+/)[0].replace(/[<>&"]/g, '');
+      var done = document.getElementById('lead-done');
+      done.innerHTML = "<strong>Thanks " + first + "!</strong> Check your inbox and spam, we'll be in touch soon.";
+      form.hidden = true; done.hidden = false;
+      if (typeof gtag === 'function') gtag('event', 'lead_form_submit', { brand: LEAD_BRAND });
+      leadFit();
+    })
+    .catch(function() {
+      btn.disabled = false; btn.textContent = 'Send';
+      leadShowError("Hmm, that didn't go through.", d);
+    })
+    .then(function() { if (timer) clearTimeout(timer); });
+});
+</script></div>
+  </div><!--//container-->
+</section><!--//sponsors-section-->
+
+
+
+
+
+
+<footer class="footer py-5 theme-bg-primary">
+    <div class="container text-center">
+
+        <ul class="social-list list-inline mb-4">
+            <li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/platformday/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a href="mailto:hello@platformday.com"><i class="fas fa-envelope fa-fw"></i></a></li>
+            <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@platformday"><i class="fab fa-youtube fa-fw"></i></a></li>
+        </ul>
+        
+        <style>.footer-family { color: rgba(255,255,255,.85); font-size: .85rem; } .footer-family a { color: #fff; font-weight: 700; text-decoration: none; }
+          .footer-family a:hover, .footer-family a:focus { color: #FFEFC7; opacity: 1; text-decoration: none; }</style>
+        
+        <p class="footer-family mb-2">Our other brands: <a href="https://sreday.com/">SREday</a>, <a href="https://llmday.com/">LLMday</a>, <a href="https://www.conf42.com/">Conf42</a></p>
+        <p class="footer-family mb-4"><a href="/assets/tnc.pdf" target="_blank">Terms &amp; conditions</a> &middot; <a href="/assets/privacy.pdf" target="_blank">Privacy Policy</a> &middot; <a href="/llms.txt">llms.txt</a></p>
+
+
+    </div><!--//container-->
+</footer>
+
+
+<!-- Javascript -->
+<script defer src="/assets/plugins/bootstrap/js/bootstrap.bundle.min.js?v=d722fa9982"></script>
+<script defer src="/assets/plugins/smoothscroll.min.js?v=5d08587d4d"></script>
+<script defer src="/assets/plugins/gumshoe/gumshoe.polyfills.min.js?v=c16ae2d7c9"></script>
+<script defer src="/assets/js/main.js?v=66c966f305"></script>
+<script defer src="/assets/js/community.js?v=225c4aa3b8" data-brand="platformday"></script>
+
+<script>
+/* Speaker shards lean up to 1 degree towards the cursor - desktop mouse only, off for reduced motion */
+(function shardTilt() {
+  if (!matchMedia('(hover: hover) and (pointer: fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var SEL = '.spk-glass .card:not(.talk-speaker):not(.talk-content)', MAX = 1;   /* talk pages hold still: easier to read (Marek 2026-10-31) */
+  var active = null, st = null, raf = 0;
+  function frame() {
+    raf = 0;
+    if (!st) return;
+    st.rx += (st.tx - st.rx) * .14; st.ry += (st.ty - st.ry) * .14;
+    st.card.style.transform = 'perspective(900px) rotateX(' + st.rx.toFixed(3) + 'deg) rotateY(' + st.ry.toFixed(3) + 'deg)';
+    if (Math.abs(st.tx - st.rx) + Math.abs(st.ty - st.ry) > .005) raf = requestAnimationFrame(frame);
+    else if (!st.on) { st.card.style.transform = ''; st = null; }
+  }
+  function kick() { if (!raf) raf = requestAnimationFrame(frame); }
+  function release() { if (st) { st.on = false; st.tx = st.ty = 0; kick(); } active = null; }
+  document.addEventListener('pointermove', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    var card = e.target.closest ? e.target.closest(SEL) : null;
+    if (card !== active) {
+      release();
+      active = card;
+      if (card) st = { card: card, rx: 0, ry: 0, tx: 0, ty: 0, on: true };
+    }
+    if (!st || !active) return;
+    var r = active.getBoundingClientRect();
+    var m = Math.min(3, MAX * Math.max(1, 600 / r.width));   /* narrow cards lean further, so every card reads like a 1 degree event card */
+    st.tx = -((e.clientY - r.top) / r.height - .5) * m * 2;
+    st.ty = ((e.clientX - r.left) / r.width - .5) * m * 2;
+    kick();
+  }, { passive: true });
+  document.documentElement.addEventListener('pointerleave', release);
+})();
+</script>
+
+<script>/* rewrite_assets.py: reload when a newer copy of this page is out */(function(){var m=document.querySelector('meta[name="build"]');if(!m||!window.fetch)return;var mine=m.getAttribute('content'),busy=0,bar=null,seg=location.pathname.split('/')[1]||'',base=/^20\d\d-/.test(seg)?'/'+seg+'/':'/',key='';try{key=decodeURIComponent(location.pathname.slice(base.length))}catch(e){return}function live(j){var p=j&&j.pages;if(!p)return null;return p[key]||p[key+'index.html']||p[key+'.html']||p[key+'/index.html']||null}function engaged(){var a=document.activeElement;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return true;var f=document.querySelectorAll('input,textarea');for(var i=0;i<f.length;i++){var e=f[i];if(/^(checkbox|radio)$/.test(e.type)?e.checked!==e.defaultChecked:(e.type!=='hidden'&&e.value!==e.defaultValue))return true}return !!document.querySelector('.modal.show')}function offer(){if(bar||!document.body)return;bar=document.createElement('div');bar.setAttribute('role','status');bar.style.cssText='position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:2000;display:flex;gap:12px;align-items:center;max-width:calc(100% - 32px);background:#111;color:#fff;padding:10px 12px 10px 18px;border-radius:999px;font:600 14px/1.3 Montserrat,sans-serif;box-shadow:0 4px 18px rgba(0,0,0,.3)';var t=document.createElement('span');t.textContent='This page was just updated (schedule, speakers or sponsors)';bar.appendChild(t);var b=document.createElement('button');b.type='button';b.textContent='Refresh';b.style.cssText='border:0;border-radius:999px;padding:6px 14px;font:inherit;cursor:pointer;background:#fff;color:#111';b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(auto){if(busy||document.visibilityState==='hidden')return;busy=1;fetch(base+'build.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){busy=0;var now=live(j);if(!now||now===mine)return;var again=false,k='fresh-reload:'+location.pathname;try{again=sessionStorage.getItem(k)===now;sessionStorage.setItem(k,now)}catch(e){}if(auto&&!again&&!engaged())location.reload();else offer()})['catch'](function(){busy=0})}check(true);document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')check(true)});addEventListener('pageshow',function(e){if(e.persisted)check(true)});setInterval(function(){check(false)},300000)})()</script>
+</body>
+</html>

@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Anderson Gobbi: Compliance as a Platform: Shift Left, Then Automate | PLATFORMday Austin 2026 Q4</title>
+	<link rel="canonical" href="https://platformday.com/2026-austin-q4/Anderson_Gobbi_ORB9_exMicrosoft_Compliance_as_a_Platform_Shift_Left__Then_Automate">
+	<!-- link previews: _build/og_images.py -->
+	<meta property="og:title" content="Anderson Gobbi: Compliance as a Platform: Shift Left, Then Automate | PLATFORMday Austin">
+	<meta property="og:description" content="At Microsoft, every Windows feature had to clear security, privacy, accessibility and global-readiness gates before ship. The gate sat at pre-release, so about 40% of gated releases were affected...">
+	<meta property="og:type" content="article">
+	<meta property="og:url" content="https://platformday.com/2026-austin-q4/Anderson_Gobbi_ORB9_exMicrosoft_Compliance_as_a_Platform_Shift_Left__Then_Automate">
+	<meta property="og:site_name" content="PLATFORMday">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://platformday.com/og/901e59ac3ef0b88d.jpg">
+	<meta property="og:image:secure_url" content="https://platformday.com/og/901e59ac3ef0b88d.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="675">
+	<meta property="og:image:alt" content="Anderson Gobbi: Compliance as a Platform: Shift Left, Then Automate | PLATFORMday Austin">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@platformday_com">
+	<meta name="twitter:creator" content="@platformday_com">
+	<meta name="twitter:title" content="Anderson Gobbi: Compliance as a Platform: Shift Left, Then Automate | PLATFORMday Austin">
+	<meta name="twitter:description" content="At Microsoft, every Windows feature had to clear security, privacy, accessibility and global-readiness gates before ship. The gate sat at pre-release, so about 40% of gated releases were affected...">
+	<meta name="twitter:image" content="https://platformday.com/og/901e59ac3ef0b88d.jpg">
+	<meta name="twitter:image:alt" content="Anderson Gobbi: Compliance as a Platform: Shift Left, Then Automate | PLATFORMday Austin">
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="At Microsoft, every Windows feature had to clear security, privacy, accessibility and global-readiness gates before ship. The gate sat at pre-release, so about 40% of gated releases were affected...">
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=dee1df0bea">
+	<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=599a5a76a9">
+	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=232851e048">
+	<link rel="manifest" href="./assets/site.webmanifest?v=19feeb0f3e">
+
+	<!-- Google Font -->
+	<link rel="stylesheet" href="/assets/css/fonts.css?v=ac4f21e544">
+
+	<!-- FontAwesome JS-->
+	<link rel="stylesheet" href="/assets/css/icons.css?v=25ca3d318d">
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="/assets/css/theme.css?v=e67a870d10">
+
+
+
+
+
+<script>/* analytics load after the page is shown (venue wifi) */function _later(f){addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(f)})}</script>
+<!-- Twitter conversion tracking base code -->
+<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],_later(function(){a.parentNode.insertBefore(u,a)}))}(window,document,'script');
+	twq('config','ofo1h');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+	<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "VideoObject",
+ "name": "Compliance as a Platform: Shift Left, Then Automate",
+ "description": "At Microsoft, every Windows feature had to clear security, privacy, accessibility and global-readiness gates before ship. The gate sat at pre-release, so about 40% of gated releases were affected, slipping 5 to 8 business days and shipping under pressure. This talk walks through how we treated compliance as a platform problem for 200+ feature teams: moving the gate to Beta, enforcing sign-off through CI, and building AI agents that cut a 7-hour global-readiness review to about 40 minutes and a 2-hour BC/DR plan review to about 20. The result was close to 100% of releases on time with no compliance-driven delay. You’ll see the six cycles of gate data that won over skeptical engineering leaders, what broke in the first version of the agents and how it was fixed, and a reusable playbook for shifting any cross-cutting gate left on your own platform.",
+ "thumbnailUrl": [
+  "https://platformday.com/2026-austin-q4/teasers/Anderson%20Gobbi.png",
+  "https://i.ytimg.com/vi/dnpsJjhziLE/hqdefault.jpg"
+ ],
+ "embedUrl": "https://www.youtube.com/embed/dnpsJjhziLE",
+ "url": "https://platformday.com/2026-austin-q4/Anderson_Gobbi_ORB9_exMicrosoft_Compliance_as_a_Platform_Shift_Left__Then_Automate.html",
+ "inLanguage": "en",
+ "publisher": {
+  "@type": "Organization",
+  "name": "PLATFORMday",
+  "url": "https://platformday.com/"
+ },
+ "uploadDate": "2026-11-19T09:00:00-05:00",
+ "recordedAt": {
+  "@type": "Event",
+  "@id": "https://platformday.com/2026-austin-q4/#event",
+  "name": "PLATFORMday Austin 2026 Q4",
+  "url": "https://platformday.com/2026-austin-q4/",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "The Sunset Room",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Austin",
+    "streetAddress": "The Sunset Room, 310 E 3rd St, Austin, TX 78701, USA",
+    "addressCountry": "United States"
+   }
+  },
+  "startDate": "2026-10-15T09:00:00-05:00",
+  "endDate": "2026-10-15T18:00:00-05:00"
+ },
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Anderson Gobbi",
+   "worksFor": {
+    "@type": "Organization",
+    "name": "ORB9 (ex-Microsoft)"
+   },
+   "sameAs": "https://www.linkedin.com/in/agobbi"
+  }
+ ],
+ "keywords": [
+  "PLATFORMday",
+  "PLATFORMday Austin 2026 Q4"
+ ],
+ "transcript": "And nice to be here. Thanks so much for the invitation. My name is Anderson Gobe, and I have worked for Microsoft for 25 years. Out of those 25 years, 15 years worked with enterprise customers. I'm originally from Brazil. And then I moved to as a program manager to unify support organization, and then the last five years working for Windows group as a product and program manager. So today we're going to talk a little bit about compliance as a platform. That was the area that I was working at. I was my main responsibility was to oversee and manage a domain compliance domains areas that was affecting about 200 engineers, 200 feature teams, and people working to release about 120 features every month for billions of users and devices around the world. So it's huge as you can imagine. The idea of the the talking here today is just to share experience we had on compliance in being a huge blocker for features release and how we fix that. So I'm going to share some of the steps we took to shift left compliance, to automate, improve and enhance our process. And by the end of the presentation I want to share with you as well a playbook with all these lessons, a checklist and some good stuff you can use yourself. So imagine you have planned a trip with your family and you go to the airport, you're ready to go, but instead of actually having the security checkpoint at the terminal entrance, they move that to the gate. Right? So it's a last minute, so you have to go to the gate and you're going to have to account for maybe 30 40 minutes waiting time at the gate because the security checkpoint is not going to change. The standard's still the same, right? What are the risks involved here? I have part of the time to to get the plane, right? So, the flight's not going to be delayed. The security checkpoints going to do the exactly what they needed to do in order to keep the flight safe as well. That exactly what what happened in my organization with compliance. We are letting all the features to be to be checked for compliance at the release gates, the last step. So, that was really tough for people to get stuff done. You can imagine having 120 features being there. 40% of the time, 40% of those features would be stuck in the key on the last minutes because they have to complete some of the compliance work that are required for release. And by the way, if you think about the timeline for release and we are strictly locking down the release of that feature at the release gates, we are engaging with those folks and I'm talking literally about 120 feature teams at least two or three weeks before the release time. So, they will have time to go through the compliance, but it's still it's last minutes, right? So, if you're releasing a feature, to be honest, compliance is not your priority. Your priority is make sure the feature is really well functioning, right? The problem is that compliance is a top priority for the organization. It means really risk, liability issues. So, we are not going to let you go if you don't comply with the regulatory requirements and the policies we have in place. So, again, one gate, everything went through at the end. We talking about 200 feature teams, 120 features per month being released, eight domain compliance, and those domain compliance, security, data privacy, global readiness, global trade, responsible AI, and so on. And more than 12 regulatory verticals as well to check every single feature they need to go through that check. The bar is too high, but the position was wrong. That why we had that backlog, that why, that's why we had that problem. And just to give another idea about what we are talking about when we say compliance at a feature level, so for example, accessibility, right? We need to make sure accessibility is a regulatory mandate at many countries and regions around the world. So we need to make sure that all the features that we are releasing they're accessible as well. So it is really important and critical for the products we are releasing. Global readiness, global readiness we are talking about localization specifically, right? The terminology we're using, the images we're using. That was one of the key problems we have global readiness. We used to there is a tool, I don't know if you're aware of that tool that called Polycheck. It is a it is really a legacy tool. We need to check at the code level all the terminologies and words and expressions we are using at the coding level and at the the user interface level as well. It would take from 7 to 8 hours to finalize a review process for a single feature being released. The reason why is because is it is a script based solution plus manual process. I would literally have to go image by image and compare to the standards and guidelines. Let me talk about a huge product in a huge company as you can imagine. So 7 8 hours just to review those images. A huge blocker. The bar is too high. I don't have time and I need to go faster at the gate, right? To make sure that compliance is done. Then I have global trade as well. I need to make sure that if I'm actually exporting and I'm doing trade as part of my product to Windows device, I'm in compliance as well and business resilience. And you can imagine it and I will mention that once, but Windows update for example, right? If Windows update is down, what is the risk? What is the really the impact that brings to millions or billions of devices and users around the world? So we need to comply with business continuity and the disaster recovery as well. Make sure that the services is always running and people are able to update their devices. That's one single example of one service running that we needed to care about. So let's understand the diagnose, right? We understand we had a problem, a big problem. We are delaying features, features are being postponed. The pressure is huge. You can imagine we are doing releasing critical features like copilot as part of Windows. And 40% of that being affected on a monthly basis. The release timeline is on the monthly basis. The last week of the month we are releasing new features and we are all being hit by compliance requirements specific. So the diagnose bring and gave us three finds. One gate position, right? The gate position was not on the right place. We are doing compliance at the last time, the last moment. So we need to think about how we can shift left, right? So that was the first discussion we had with the leadership. Let's try to shift left compliance and give people more time. The idea was to move that left so we can have additional time. If you think about the airports scenario again, the security checkpoint is at the terminal entrances. So that's why you plan ahead and have time. Once you go through that terminal entrance and you have the checkpoint, now you're free to go, right? You can have some problems in big lines to get in the airplane, but you're not going to have the same standards and the security checkpoints time to go through the deadline and get inside the airplane. And the find number two was the one domain. Like I mentioned, global readiness was responsible for 40% of the delay in the backlog we had in place. So we had opportunity to do something there, right? But our priority was first to shift left. Then we're going to try to apply technology, improve process, and also use AI to automate some of this process. And the find number three was about resources. We are using 140 senior hours a month to take care of that backlog. That's a lot of work, a lot of work to be done. We have a team of vendors, but we also have for each specific domain people being engaged, right? So the the leads and the engineers being engaged with the future teams to make sure every single domain was on time and had stuff done before the release. Now the bad. We asked them, let's try to move and shift left the compliance, right? That was the approach. We had a meeting with the leadership, we had a meeting with the engineering teams, and we asked them, instead of actually doing compliance at the gates, at the release gate, we're going to move that to beta release. But beta release, my product is not ready, my feature is not ready. How I'm going to do that? So if you're ready to go beta, even if your product is not ready, I'm sure that for compliance, which should be by the way by design, you should be able to develop a product at the beta level and accomplish all the compliance requirements. We challenge the organization that. We have some resistance. We use data to fight back and we got sponsorship support as well. That's really important, right? Number two, so you want to move back, we want to shift left. Number two, we want to pave the road. What that means, you need to give support as well to your teams because move shift left also means I'm not blocking you at the last minute, I'm blocking you at the beta. And this is happening in your life cycle. It's a huge block right there. So we have war rooms, we have weekly meetings with leadership and you get exposed, right? Because you're not completing your compliance. But if I want to do that, I need to provide the readiness, I need to provide off hours, I need to provide resource. I need to make sure that you are fully understand what you need to be done, what type of assessment you need to run, what type of requirements you need to comply with, and who should be responsible for each of the domains. If I need help, who should I talk to, right? That team should be able to help you all the as well. And the move number three, we're going to automate the review, but never the approver. So, yes, we apply some of the AI that work the team work a lot to automate through AI. It makes sense. It makes a lot of sense for compliance. And the reason why is because the governance piece is already there. If you think about a company as large as this one, they're going to have the the price standards. It's all there, right? But having automation in place to do business continuity and disaster recovery is one thing. I was the lead for that team for two years, and I literally was responsible to personally review and approve more than 200 critical services business continuity disaster recovery. The tool helps a lot, but you still need to find after that they are good to go, right? So, using AI can speed up this process a lot because you just teach the agents how to automate that process. The agent is going to use a federal structure and connected to a reg for structure, so they know how to consume the information about the regulatory requirements and the enterprise standards. And you can use that without hallucination to review the outputs of those assessments, right? And we did that. We did that for business continuity and disaster recovered, and we also did that for global readiness. Helps a lot to improve. Again, the bar didn't move. The time did. So, we moved that. We shifted left. We are doing assessments in an early stage, and then sign offs to the same. We just sign off before the the last fork for release enforcing the pipeline. The only difference is now is that if you think about that, if you think about that, we are asking you to complete compliance mandates three weeks before beta release. And we also have we still have those six stages until we we hit release less release gates, right? Enforcing that means you should be ready for beta, but then if you're not 100% ready, at least we know where you are. And we're going to stick with you, work with you on the exceptions, some of those exceptional rules, and make sure that you are ready for releasing time. We got pushed back as I mentioned, right? So one of the pushbacks was for from a big leadership team, and they they really fought back because beta again, beta, I'm not ready. I don't have really my experience ready as a product. I'm just really at the beta release. You need to give me more time. We were able actually to show this this team specifically that they were the one missing most of the release because of compliance mandates. And we got leadership approval and leadership sponsorship again because compliance is really a priority. What happened with that team specifically is that out of those backlog that I mentioned, 40% of backlog and then a lot of features being affected, 11 features was around 11 features was on that team specifically. And once they shift left, that moved back to that moved down to two features per release. Two features is much better to manage at the last minute than 11, right? They finally agree with us. We win that space and they support us to through the through the change as well. Now pave the roads. I'm shift to left, but I need to make sure that I'm also giving support back to my community, right? To my engineering teams, to my feature teams. We're going to have a checklist available for you for every single feature you have. That checklist will include the regulatory mandates. You're going to connect you're going to connect to all the domain compliances through assessment. We were able to unify all the assessments with the specific finds, and you have to provide evidence for every single domain compliance domain, you have to provide evidence that you are ready to go. Another thing that happened was much better for us because the last minute we were not able to leverage a score cards by product team showing that you're not ready at compliance level. Now moving and shifting left at the beta release, guess what happens? We are on the score card, right? So you can see those huge blockers, the reds marked, and that's compliance. So now we have voice. We go to war room, we go to the leadership calls for every week and we can speak about what's going on, right? And the way that happened is that they going to call out if you're a feature owner, why you didn't comply? Why you didn't finish this specific requirement for compliance? And then you're going to have to answer those questions, you're going to have to get your stuff done. But it's still at the beta release. It's not the last minute. I never had the opportunity to have this conversation before at the release gate because release gate they are celebrating the fact that the feature is good for release. But the bad guys are coming back to you and they say you're not releasing. I'm so sorry because compliance is not ready. Off hours and the support readiness is really important as well. Make sure that your team is ready to support them through the path. Escalation path as well. So what means really? What that means really is that once we shift left, we are able to do a better governance and orchestration. Finally we're able to do product management of the stuff that we need to comply with at the product level. We never had that opportunity before. Now when the automation happens, right? And I can talk about my own experience. I know that it's still transforming. I know that it's still happening. A lot of stuff is going on right now. But I was responsible for global readiness as I mentioned. Global readiness is a lot of manual process. I would spend seven eight hours for a specific feature because I have to really review the specific components of a feature. Can give an example. A print a printing feature that we are releasing. I got a once up a feature that was being released and they have about 70 images. I have to go one by And I have to review against all the standards and requirements and guidelines we have. Come on, I'm going to use AI for that. And I built AI myself. I'm not a dev by the way. So I used prompt based then I moved to Copilot Studio. I was able to structure that using RAG with all the standards. The agent was not hallucinating anymore. It was hallucinating a little bit before, so I learned that lesson. That was nice. I was able to automate that process. My vendor's team, they used the agents a lot. Then legal departments, they also used that. And guess what happened? Even the engineering, the feature team started using that feature. So that anticipates a lot. They actually doing those reviews by themselves. The agent would send me a notification. I would just review the evidence, the output and approve right away, right? That's 40% of backlog gone with automation, AI automation. But again, I was able to do this because I now have time. Shift to RAG is really key for that. And then I have also another example of that with the business continuity and disaster recovery. Again, assessment and review process, I was able to automate and decrease the time from 2 hours to 20 minutes. So the AI helps a lot. I know that I'm not Microsoft anymore, but I know that the team is still working on that. They are doing a lot of automation. And and I know that for some case, regulatory mandates and regulatory requirements that usually would take 13 days to get done at the coding level, they are doing today in 40 minutes. That's a huge improvement, right? So AI helps a lot that they move faster and comply with those mandates. So this is just a learning from my point that I made early. So it's just right when you are deploying AI to automate and make faster decisions, it is really important for us to test that first, right? So when I did that for the global readiness on my own, I was using these agents a lot, and I have the knowledge. So for me, it was easy to really catch the mistakes and get it done. When I provide that agent to my vendors, to my team, they made some mistakes, and I was able to catch that and improve the agents, right? So it has to be grounded. It has to be really structured. You have to use your agents has for compliance your agents has to be grounded in specific information. The enterprise level standards has to be part of the agents. You cannot really use a generative AI for that stuff, right? It has to be closed. It has to be using specific information. If you have to define and set up MCPs to connect to the internal systems, you're going to get it done properly, but you need to ensure that the information that you are reviewing and the evidence is you are looking for a grounded on the enterprise data level that you have there. So same scope, same bar, but we move earlier. So before, 40% lag, huge backlog and delay, and then after, close to zero. No compliance driven delay. We have localization backlog as I mentioned for every single cycle. With the global readiness automation through AI and the agents being spread across the organization, we had zero before four. Easy easy one to get fixed. I built the agents myself. It was not a big deal, and that helps a lot. Review time per escalated feature, seven to eight hours, and now it's about 40 minutes. So it's a lot of improvement there. Senior review hours, 100 hour 140 hours per month, that dropped down to 13 per month. I don't have escalation because I'm actually getting people ready before, and they have readiness, they have access to source, they can escalate, they can work with the engineering teams, they can work with the compliance domain leads. I don't need to spend and to invest more time to get stuff done anymore because I just move earlier and I was structured, organized, I orchestrated better my program for the life cycle. And then teams doing compliance work and the pressure, that was a common scenario before, not anymore with because now we have obligations known as a beta, right? So they didn't know about that until they are releasing at the gates. Now they are aware of that. We are fully integrated to the system and they will be aware they have time to get done, so much better approach. At this scope in the criteria we still work with the same number of people, we still have the same domain domain compliances and we still have the same regulatory verticals, right? So no change there. Just really shifts left and we improve our process. So I want to leave five rules for any cross-cutting gate tha"
+}</script>
+	
+<meta name="build" content="540fd5d91ff4">
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script>_later(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-CQ2KV6LK8G';document.head.appendChild(s)})</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CQ2KV6LK8G');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-17496979257');
+</script>
+
+<style>
+	.tinted {
+		box-shadow: 0 3000px rgba(0, 0, 0, 0.5) inset;
+	}
+	.retro {
+		font-family: 'Monoton', sans-serif;
+	}
+	.logo {
+		font-size: 5rem;
+		color: white;
+		font-weight: 400;
+	}
+	.theme-bg-primary {
+		background: #E2971D;
+	}
+	.hero-block .social-list li, footer .social-list li {
+		font-size: 1.75rem;
+	}
+	.hero-block .social-list li a, footer .social-list li a {
+		color: white;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	section[id] {
+		scroll-margin-top: 70px;
+	}
+	#home {
+		scroll-margin-top: 70px;
+	}
+	.hero-cta a, .hero-cta a:hover { text-decoration: none; }
+	:root {
+		--brand: #E2971D;
+		--brand-light: color-mix(in srgb, #E2971D 70%, white);
+		--brand-lighter: color-mix(in srgb, #E2971D 45%, white);
+		--brand-lightest: color-mix(in srgb, #E2971D 15%, white);
+		--brand-pale: color-mix(in srgb, #E2971D 10%, white);
+		--brand-dark: color-mix(in srgb, #E2971D 100%, black 20%);
+		--brand-darker: color-mix(in srgb, #E2971D 100%, black 35%);
+	}
+	.header {
+		/* a heavier frost (Marek 2026-10-13): at 12px, headings scrolling under the bar showed as a dark smudge */
+		background: rgba(20, 28, 37, 0.62) !important;
+		backdrop-filter: blur(30px) saturate(140%);
+		-webkit-backdrop-filter: blur(30px) saturate(140%);
+		border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+	}
+  /* speaker cards and the talk page's speaker / abstract boxes as frosted grey glass panes over a soft aurora (Marek
+     2026-10-14, option A of Desktop "speaker-glass-shards-2026-10-14"; buttons and icons keep their old design).
+     Opt-in: the section gets .spk-glass and a <div class="spk-aurora">. Phones skip the blur (dozens of blurred cards are
+     heavy there) and use a slightly more opaque grey, which reads the same over the already-blurred aurora. */
+  .spk-glass { position: relative; isolation: isolate; overflow: clip; }
+  .spk-aurora { position: absolute; inset: 0; z-index: -1; pointer-events: none; filter: blur(60px);
+    background: radial-gradient(40% 30% at 10% 12%, color-mix(in srgb, var(--brand) 40%, transparent), transparent 70%),
+      radial-gradient(35% 28% at 88% 10%, rgba(245,158,11,.30), transparent 70%),
+      radial-gradient(40% 30% at 72% 52%, rgba(20,184,166,.20), transparent 70%),
+      radial-gradient(42% 30% at 18% 62%, color-mix(in srgb, color-mix(in srgb, var(--brand) 45%, #ec4899) 30%, transparent), transparent 70%),
+      radial-gradient(40% 28% at 85% 90%, color-mix(in srgb, var(--brand) 30%, transparent), transparent 70%); }
+  .spk-glass .card { background: rgba(226,227,232,.5); border: 1px solid rgba(255,255,255,.72); border-radius: 26px; overflow: hidden;
+    -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
+    box-shadow: 0 18px 44px rgba(30,15,40,.14), inset 0 1px 0 rgba(255,255,255,.9), inset 0 -1px 0 rgba(255,255,255,.3); }
+  .spk-glass .card-img-top { background: transparent; padding: 12px 12px 0; }
+  .spk-glass .card-footer { background: transparent; border-top: 0; }
+  /* readability first (Marek 2026-10-14): long text sits on a near-white pane, like the speaker pop-up's reading area,
+     and the company line goes darker than Bootstrap's muted grey */
+  .spk-glass .talk-content { background: rgba(247,247,250,.86); }
+  .spk-glass .card .meta { color: #3d3a40; }
+  .spk-glass .social-list a { color: #0a66c2; }   /* LinkedIn's own blue: the lighter theme blue is 2.5:1 on the glass */
+  /* LinkedIn as a frosted bubble on the headshot's rim (Marek 2026-10-20), on the event page's speaker cards and on the
+     talk pages. The headshot disks sit low in the square (centre 50% / 60%, radius ~36.5%), so 75% / 88% is the rim at
+     about five o'clock. Two LinkedIns: side by side, both lower right. Frosted white, the "in" in the brand colour. */
+  .spk-pic { position: relative; margin: 12px 12px 0; }
+  .spk-glass .spk-pic .card-img-top { padding: 0; }
+  .spk-li { position: absolute; left: 75%; top: 88%; transform: translate(-50%, -50%); width: 40px; height: 40px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; color: var(--brand); font-size: 1.05rem; text-decoration: none;
+    background: rgba(255,255,255,.81); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    border: 2px solid rgba(255,255,255,.95); box-shadow: 0 2px 10px rgba(0,0,0,.08); transition: background .2s; }
+  .spk-li.spk-li-left { left: 25%; }
+  .spk-li:hover, .spk-li:focus { background: rgba(255,255,255,.9); color: var(--brand); }
+  @media (max-width: 767.98px) { .spk-pic { margin: 8px 8px 0; } .spk-li { width: 34px; height: 34px; font-size: .92rem; } }
+  @media (max-width: 767.98px) {
+    .spk-glass .card { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(232,233,238,.66); border-radius: 20px;
+      box-shadow: 0 10px 26px rgba(30,15,40,.12), inset 0 1px 0 rgba(255,255,255,.9); }
+    .spk-glass .card-img-top { padding: 8px 8px 0; }
+    .spk-glass .talk-content { background: rgba(248,248,250,.92); }
+  }
+</style>
+
+
+<body>
+	<header id="header" class="header fixed-top">
+		<div class="branding">
+			<div class="container-fluid">
+				<nav class="main-nav navbar navbar-expand-lg">
+					<div class="site-logo"><a href="index.html">
+                        <!-- <img class="logo-icon" src="/assets/images/logo-white.svg?v=318fd0dbf1" alt="logo"></a> -->
+                    </div>
+
+					
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div id="navigation" class="navbar-collapse collapse  justify-content-lg-end me-lg-3">
+						
+						<ul class="nav navbar-nav">
+
+							<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#schedule">Schedule</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#speakers">Speakers</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#venue">Venue</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#sponsors">Sponsors</a></li>
+						</ul><!--//nav-->
+						
+					</div><!--//navabr-collapse-->
+
+				</nav><!--//main-nav-->
+
+			</div><!--//container-->
+		</div><!--//branding-->
+	</header><!--//header-->
+
+	
+	<div id="home" class="hero-block">
+		<div id="hero-carousel" class="hero-carousel carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+			<div class="carousel-inner">
+				
+				<div class="carousel-item tinted active" style="background:url('../photos/platformday-hero-2.webp?v=f3891cd2b3') no-repeat center; background-size: cover;"></div>
+				
+			</div>
+		</div>
+		<div class="container">
+			<div class="hero-text-block text-center" style="max-width: 100%;">
+<h1 class="logo retro mb-4"><img src="/assets/images/platformday_sticker.webp?v=51a79a5e1b" alt="PLATFORMday" style="height: 200px;" /></h1>
+				
+				<h2 class="text-white mb-3">Platform Engineering, DevEx and Infrastructure</h2>
+				<h3 class="text-white"><i class="far fa-calendar-alt me-2"></i>October 15, 2026 <i class="fas fa-map-marker-alt mx-2"></i>The Sunset Room, Austin, Texas, USA</h3>
+				<div class="hero-cta hero-cta-row">
+					
+					<ul class="social-list list-inline" style="margin:0;">
+						<li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/platformday/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a href="mailto:hello@platformday.com"><i class="fas fa-envelope fa-fw"></i></a></li>
+						<li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@platformday"><i class="fab fa-youtube fa-fw"></i></a></li>
+					</ul>
+					
+					<a class="btn btn-secondary btn-lg cta-right" href="https://www.youtube.com/playlist?list=PLH5qXlhFXjDA" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="white" style="vertical-align:middle;margin-right:6px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Playlist</a>
+					
+			    </div>
+				
+			</div><!--//hero-text-block-->
+		</div><!--//container-->
+
+	</div><!--//hero-block-->
+	
+
+	<div class="stats-block theme-bg-primary text-white py-4 text-center">
+		<div class="container">
+			<div class="row">
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Day</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						
+						
+						<div class="number">15</div>
+						<div class="unit">Speakers</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Track</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">110</div>
+						<div class="unit">Attendees</div>
+					</div><!--//item-->
+				</div><!--//col-->
+			</div>
+		</div><!--//container-->
+	</div><!--//stats-block-->
+
+
+<!-- CONTENT -->
+
+
+<style>
+  .talk-content .desc p,
+  .talk-content .desc li {
+    text-align: justify;
+    line-height: 1.75;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  .talk-content .desc {
+    padding-bottom: 0.25rem;
+  }
+  /* Phones: speaker card and abstract stack full width; justified text leaves rivers in a narrow column */
+  @media (max-width: 767.98px) {
+    .talk-content .desc p,
+    .talk-content .desc li { text-align: left; }
+    .talk-speaker .spk-pic { max-width: 320px; margin: 8px auto 0; }
+  }
+  /* Keynote / Workshop pill before the title, same as the schedule (index.html) */
+  /* AEO (2026-12-12): who, where and when in one plain line under the title; the video as a plain link under the player */
+  /* 2026-12-14: the line is hidden for people (the speaker card and the header already say it), still in the HTML for bots */
+  .aeo-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+  /* Long titles (2026-12-14): lines of even length instead of one full line and a leftover word or two, in a narrower
+     column; a very long title steps down a size, on phones a mid-length one too */
+  .talk-title { max-width: 920px; margin-left: auto; margin-right: auto; text-wrap: balance; line-height: 1.25; }
+  .talk-title.is-long { font-size: 1.9rem; }
+  @media (max-width: 767.98px) { .talk-title.is-mid { font-size: 1.6rem; } .talk-title.is-long { font-size: 1.45rem; } }
+  .talk-yt-link { display: inline-block; margin-top: .6rem; font-size: .85rem; font-weight: 600; color: var(--brand); text-decoration: none; }
+  .talk-yt-link:hover, .talk-yt-link:focus { color: #222; text-decoration: none; }
+  .kn-pill { display: inline-block; background: var(--brand); color: #fff; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: .45em; letter-spacing: .06em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; margin-right: 10px; vertical-align: middle; line-height: 1.4; }
+</style>
+
+<section id="speakers-section" class="speakers-section section spk-glass">
+  <div class="spk-aurora" aria-hidden="true"></div>
+  <div class="container">
+    <h1 class="section-heading talk-title is-mid text-center mb-4">Compliance as a Platform: Shift Left, Then Automate</h1>
+    <p class="talk-line aeo-hidden">Talk by Anderson Gobbi (ORB9 (ex-Microsoft)) at PLATFORMday Austin 2026 Q4, October 15, 2026, Austin.</p>
+    <div class="row">
+
+      <div class="col-12 col-md-4 col-lg-3 mb-4" style="align-self:start;">
+        <div class="card talk-speaker">
+          <div class="spk-pic"><img src="../speakers/Anderson Gobbi.webp?v=edd9d3a781" class="card-img-top rounded-0" alt="Anderson Gobbi"><a class="spk-li" target="_blank" rel="noopener" href="https://www.linkedin.com/in/agobbi" aria-label="Anderson Gobbi on LinkedIn"><i class="fab fa-linkedin-in"></i></a></div>
+          <div class="card-body">
+            <h5 class="card-title mb-2">Anderson Gobbi</h5>
+            <div class="card-text mb-3">
+              <div class="meta">ORB9 (ex-Microsoft)</div>
+            </div><!--//card-text-->
+          
+<details class="tx-fold" style="margin:.25rem .75rem .5rem;font-size:.75rem;color:#8a919c;"><summary style="cursor:pointer;opacity:.75;">Transcript</summary><div lang="en" style="max-height:20rem;overflow:auto;margin-top:.5rem;font-size:.85rem;line-height:1.55;"><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=0" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:00</a> And nice to be here. Thanks so much for the invitation. My name is Anderson Gobe, and I have worked for Microsoft for 25 years. Out of those 25 years, 15 years worked with enterprise customers. I'm originally from Brazil. And then I moved to as a program manager to unify support organization, and then the last five years working for Windows group as a product and program manager. So today we're going to talk a little bit about compliance as a platform. That was the area that I was working at. I was my main responsibility was to oversee and manage a domain compliance domains areas that was affecting about 200 engineers, 200 feature teams, and people working to release about 120 features every month for billions of users and devices around the world. So it's huge as you can imagine.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=56" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:56</a> The idea of the the talking here today is just to share experience we had on compliance in being a huge blocker for features release and how we fix that. So I'm going to share some of the steps we took to shift left compliance, to automate, improve and enhance our process. And by the end of the presentation I want to share with you as well a playbook with all these lessons, a checklist and some good stuff you can use yourself. So imagine you have planned a trip with your family and you go to the airport, you're ready to go, but instead of actually having the security checkpoint at the terminal entrance, they move that to the gate.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=102" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">1:42</a> Right? So it's a last minute, so you have to go to the gate and you're going to have to account for maybe 30 40 minutes waiting time at the gate because the security checkpoint is not going to change. The standard's still the same, right? What are the risks involved here? I have part of the time to to get the plane, right? So, the flight's not going to be delayed. The security checkpoints going to do the exactly what they needed to do in order to keep the flight safe as well. That exactly what what happened in my organization with compliance. We are letting all the features to be to be checked for compliance at the release gates, the last step. So, that was really tough for people to get stuff done. You can imagine having 120 features being there. 40% of the time, 40% of those features would be stuck in the key on the last minutes because they have to complete some of the compliance work that are required for release.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=165" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">2:45</a> And by the way, if you think about the timeline for release and we are strictly locking down the release of that feature at the release gates, we are engaging with those folks and I'm talking literally about 120 feature teams at least two or three weeks before the release time. So, they will have time to go through the compliance, but it's still it's last minutes, right? So, if you're releasing a feature, to be honest, compliance is not your priority. Your priority is make sure the feature is really well functioning, right? The problem is that compliance is a top priority for the organization. It means really risk, liability issues. So, we are not going to let you go if you don't comply with the regulatory requirements and the policies we have in place.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=211" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">3:31</a> So, again, one gate, everything went through at the end. We talking about 200 feature teams, 120 features per month being released, eight domain compliance, and those domain compliance, security, data privacy, global readiness, global trade, responsible AI, and so on. And more than 12 regulatory verticals as well to check every single feature they need to go through that check. The bar is too high, but the position was wrong. That why we had that backlog, that why, that's why we had that problem. And just to give another idea about what we are talking about when we say compliance at a feature level, so for example, accessibility, right? We need to make sure accessibility is a regulatory mandate at many countries and regions around the world. So we need to make sure that all the features that we are releasing they're accessible as well. So it is really important and critical for the products we are releasing. Global readiness, global readiness we are talking about localization specifically, right? The terminology we're using, the images we're using. That was one of the key problems we have global readiness. We used to there is a tool, I don't know if you're aware of that tool that called Polycheck.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=284" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">4:44</a> It is a it is really a legacy tool. We need to check at the code level all the terminologies and words and expressions we are using at the coding level and at the the user interface level as well. It would take from 7 to 8 hours to finalize a review process for a single feature being released. The reason why is because is it is a script based solution plus manual process. I would literally have to go image by image and compare to the standards and guidelines. Let me talk about a huge product in a huge company as you can imagine. So 7 8 hours just to review those images. A huge blocker. The bar is too high. I don't have time and I need to go faster at the gate, right? To make sure that compliance is done.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=332" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">5:32</a> Then I have global trade as well. I need to make sure that if I'm actually exporting and I'm doing trade as part of my product to Windows device, I'm in compliance as well and business resilience. And you can imagine it and I will mention that once, but Windows update for example, right? If Windows update is down, what is the risk? What is the really the impact that brings to millions or billions of devices and users around the world? So we need to comply with business continuity and the disaster recovery as well. Make sure that the services is always running and people are able to update their devices. That's one single example of one service running that we needed to care about. So let's understand the diagnose, right? We understand we had a problem, a big problem. We are delaying features, features are being postponed. The pressure is huge. You can imagine we are doing releasing critical features like copilot as part of Windows.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=387" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">6:27</a> And 40% of that being affected on a monthly basis. The release timeline is on the monthly basis. The last week of the month we are releasing new features and we are all being hit by compliance requirements specific. So the diagnose bring and gave us three finds. One gate position, right? The gate position was not on the right place. We are doing compliance at the last time, the last moment. So we need to think about how we can shift left, right? So that was the first discussion we had with the leadership. Let's try to shift left compliance and give people more time. The idea was to move that left so we can have additional time. If you think about the airports scenario again, the security checkpoint is at the terminal entrances. So that's why you plan ahead and have time. Once you go through that terminal entrance and you have the checkpoint, now you're free to go, right?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=442" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">7:22</a> You can have some problems in big lines to get in the airplane, but you're not going to have the same standards and the security checkpoints time to go through the deadline and get inside the airplane. And the find number two was the one domain. Like I mentioned, global readiness was responsible for 40% of the delay in the backlog we had in place. So we had opportunity to do something there, right? But our priority was first to shift left. Then we're going to try to apply technology, improve process, and also use AI to automate some of this process. And the find number three was about resources. We are using 140 senior hours a month to take care of that backlog.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=487" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">8:07</a> That's a lot of work, a lot of work to be done. We have a team of vendors, but we also have for each specific domain people being engaged, right? So the the leads and the engineers being engaged with the future teams to make sure every single domain was on time and had stuff done before the release. Now the bad. We asked them, let's try to move and shift left the compliance, right? That was the approach. We had a meeting with the leadership, we had a meeting with the engineering teams, and we asked them, instead of actually doing compliance at the gates, at the release gate, we're going to move that to beta release. But beta release, my product is not ready, my feature is not ready. How I'm going to do that?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=531" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">8:51</a> So if you're ready to go beta, even if your product is not ready, I'm sure that for compliance, which should be by the way by design, you should be able to develop a product at the beta level and accomplish all the compliance requirements. We challenge the organization that. We have some resistance. We use data to fight back and we got sponsorship support as well. That's really important, right? Number two, so you want to move back, we want to shift left. Number two, we want to pave the road. What that means, you need to give support as well to your teams because move shift left also means I'm not blocking you at the last minute, I'm blocking you at the beta.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=573" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">9:33</a> And this is happening in your life cycle. It's a huge block right there. So we have war rooms, we have weekly meetings with leadership and you get exposed, right? Because you're not completing your compliance. But if I want to do that, I need to provide the readiness, I need to provide off hours, I need to provide resource. I need to make sure that you are fully understand what you need to be done, what type of assessment you need to run, what type of requirements you need to comply with, and who should be responsible for each of the domains. If I need help, who should I talk to, right? That team should be able to help you all the as well. And the move number three, we're going to automate the review, but never the approver. So, yes, we apply some of the AI that work the team work a lot to automate through AI. It makes sense. It makes a lot of sense for compliance. And the reason why is because the governance piece is already there.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=629" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">10:29</a> If you think about a company as large as this one, they're going to have the the price standards. It's all there, right? But having automation in place to do business continuity and disaster recovery is one thing. I was the lead for that team for two years, and I literally was responsible to personally review and approve more than 200 critical services business continuity disaster recovery. The tool helps a lot, but you still need to find after that they are good to go, right? So, using AI can speed up this process a lot because you just teach the agents how to automate that process. The agent is going to use a federal structure and connected to a reg for structure, so they know how to consume the information about the regulatory requirements and the enterprise standards. And you can use that without hallucination to review the outputs of those assessments, right? And we did that. We did that for business continuity and disaster recovered, and we also did that for global readiness.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=692" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">11:32</a> Helps a lot to improve. Again, the bar didn't move. The time did. So, we moved that. We shifted left. We are doing assessments in an early stage, and then sign offs to the same. We just sign off before the the last fork for release enforcing the pipeline. The only difference is now is that if you think about that, if you think about that, we are asking you to complete compliance mandates three weeks before beta release. And we also have we still have those six stages until we we hit release less release gates, right? Enforcing that means you should be ready for beta, but then if you're not 100% ready, at least we know where you are. And we're going to stick with you, work with you on the exceptions, some of those exceptional rules, and make sure that you are ready for releasing time.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=747" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">12:27</a> We got pushed back as I mentioned, right? So one of the pushbacks was for from a big leadership team, and they they really fought back because beta again, beta, I'm not ready. I don't have really my experience ready as a product. I'm just really at the beta release. You need to give me more time. We were able actually to show this this team specifically that they were the one missing most of the release because of compliance mandates. And we got leadership approval and leadership sponsorship again because compliance is really a priority. What happened with that team specifically is that out of those backlog that I mentioned, 40% of backlog and then a lot of features being affected, 11 features was around 11 features was on that team specifically. And once they shift left, that moved back to that moved down to two features per release. Two features is much better to manage at the last minute than 11, right? They finally agree with us. We win that space and they support us to through the through the change as well.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=816" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">13:36</a> Now pave the roads. I'm shift to left, but I need to make sure that I'm also giving support back to my community, right? To my engineering teams, to my feature teams. We're going to have a checklist available for you for every single feature you have. That checklist will include the regulatory mandates. You're going to connect you're going to connect to all the domain compliances through assessment. We were able to unify all the assessments with the specific finds, and you have to provide evidence for every single domain compliance domain, you have to provide evidence that you are ready to go. Another thing that happened was much better for us because the last minute we were not able to leverage a score cards by product team showing that you're not ready at compliance level. Now moving and shifting left at the beta release, guess what happens? We are on the score card, right? So you can see those huge blockers, the reds marked, and that's compliance. So now we have voice. We go to war room, we go to the leadership calls for every week and we can speak about what's going on, right? And the way that happened is that they going to call out if you're a feature owner, why you didn't comply? Why you didn't finish this specific requirement for compliance?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=890" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">14:50</a> And then you're going to have to answer those questions, you're going to have to get your stuff done. But it's still at the beta release. It's not the last minute. I never had the opportunity to have this conversation before at the release gate because release gate they are celebrating the fact that the feature is good for release. But the bad guys are coming back to you and they say you're not releasing. I'm so sorry because compliance is not ready. Off hours and the support readiness is really important as well. Make sure that your team is ready to support them through the path. Escalation path as well. So what means really? What that means really is that once we shift left, we are able to do a better governance and orchestration. Finally we're able to do product management of the stuff that we need to comply with at the product level.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=938" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">15:38</a> We never had that opportunity before. Now when the automation happens, right? And I can talk about my own experience. I know that it's still transforming. I know that it's still happening. A lot of stuff is going on right now. But I was responsible for global readiness as I mentioned. Global readiness is a lot of manual process. I would spend seven eight hours for a specific feature because I have to really review the specific components of a feature. Can give an example. A print a printing feature that we are releasing. I got a once up a feature that was being released and they have about 70 images. I have to go one by And I have to review against all the standards and requirements and guidelines we have. Come on, I'm going to use AI for that. And I built AI myself. I'm not a dev by the way. So I used prompt based then I moved to Copilot Studio. I was able to structure that using RAG with all the standards. The agent was not hallucinating anymore. It was hallucinating a little bit before, so I learned that lesson. That was nice. I was able to automate that process. My vendor's team, they used the agents a lot. Then legal departments, they also used that. And guess what happened? Even the engineering, the feature team started using that feature. So that anticipates a lot. They actually doing those reviews by themselves. The agent would send me a notification. I would just review the evidence, the output and approve right away, right? That's 40% of backlog gone with automation, AI</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=1032" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">17:12</a> automation. But again, I was able to do this because I now have time. Shift to RAG is really key for that. And then I have also another example of that with the business continuity and disaster recovery. Again, assessment and review process, I was able to automate and decrease the time from 2 hours to 20 minutes. So the AI helps a lot. I know that I'm not Microsoft anymore, but I know that the team is still working on that. They are doing a lot of automation. And and I know that for some case, regulatory mandates and regulatory requirements that usually would take 13 days to get done at the coding level, they are doing today in 40 minutes. That's a huge improvement, right? So AI helps a lot that they move faster and comply with those mandates.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=1085" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">18:05</a> So this is just a learning from my point that I made early. So it's just right when you are deploying AI to automate and make faster decisions, it is really important for us to test that first, right? So when I did that for the global readiness on my own, I was using these agents a lot, and I have the knowledge. So for me, it was easy to really catch the mistakes and get it done. When I provide that agent to my vendors, to my team, they made some mistakes, and I was able to catch that and improve the agents, right? So it has to be grounded. It has to be really structured. You have to use your agents has for compliance your agents has to be grounded in specific information. The enterprise level standards has to be part of the agents.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=1134" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">18:54</a> You cannot really use a generative AI for that stuff, right? It has to be closed. It has to be using specific information. If you have to define and set up MCPs to connect to the internal systems, you're going to get it done properly, but you need to ensure that the information that you are reviewing and the evidence is you are looking for a grounded on the enterprise data level that you have there. So same scope, same bar, but we move earlier. So before, 40% lag, huge backlog and delay, and then after, close to zero. No compliance driven delay. We have localization backlog as I mentioned for every single cycle. With the global readiness automation through AI and the agents being spread across the organization, we had zero before four.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=1186" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">19:46</a> Easy easy one to get fixed. I built the agents myself. It was not a big deal, and that helps a lot. Review time per escalated feature, seven to eight hours, and now it's about 40 minutes. So it's a lot of improvement there. Senior review hours, 100 hour 140 hours per month, that dropped down to 13 per month. I don't have escalation because I'm actually getting people ready before, and they have readiness, they have access to source, they can escalate, they can work with the engineering teams, they can work with the compliance domain leads. I don't need to spend and to invest more time to get stuff done anymore because I just move earlier and I was structured, organized, I orchestrated better my program for the life cycle.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=1233" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">20:33</a> And then teams doing compliance work and the pressure, that was a common scenario before, not anymore with because now we have obligations known as a beta, right? So they didn't know about that until they are releasing at the gates. Now they are aware of that. We are fully integrated to the system and they will be aware they have time to get done, so much better approach. At this scope in the criteria we still work with the same number of people, we still have the same domain domain compliances and we still have the same regulatory verticals, right? So no change there. Just really shifts left and we improve our process. So I want to leave five rules for any cross-cutting gate that you have as a challenge in your organization, right? So number one, diagnose position before adding people.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=1288" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">21:28</a> Are you doing what you're supposed to do in the right time in your pipeline? We learned that with security, right? Security shifts left. There was a big movement for Microsoft. I remember that security by design, right? That was the big campaign we have. Compliance mandates becomes more and more critical this time, right? And company as big as Microsoft, we still learn how to properly adjust and apply compliance that's going to serve the billions of device around the world. That there was a challenge, that's still being the challenge and but we learn and we are adjusting to improve that. Assess early and then sign off late late. You don't need to do assessment right before the time for sign off, right?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=1333" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">22:13</a> And regulatory mandate is still required a sign off. We are not going to automate sign off with AI. It's not going to happen. It's a human based responsibility, right? Accountability has to be in a human basis. So, I needed to provide and I needed to build AI that is capable to work in a very limited with a specific boundaries so I can actually get the get the output and rely on my knowledge to improve what needs to be approved in time. Enforcing the pipeline that was really cool because CI and CD now that I moved to beta that was organically integrated. So, I have those blockers there. That was a big surprise for many dozens of feature teams. They didn't realize that until they see why we block. Why is that? What is exactly that? Why compliance is blocking to move forward? We were able to provide readiness and to help them and it's much better now because we are doing the work early.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/dnpsJjhziLE?t=1395" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">23:15</a> Pave the road and automate the review never the approval, right? So, that's another another skill as well, another lesson. We cannot automate the approval. So, folks, that's what I have today to share with you. I put together a compliance playbook. But it's not only about the the compliance. It is actually about how to shift left any blockers you can have in your pipeline and how you can properly get this done. So, you can get this on the QR code that I put in here or just go to my website forward slash build compliance. That's all I have. Thank you so much.</p></div></details>
+</div><!--//card-->
+          
+        </div><!--//card-->
+      </div><!--//col-->
+
+      <div class="col-12 col-md-8 col-lg-9 mb-4">
+        <div class="card talk-content">
+          <div class="card-body">
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Abstract</h5>
+                <p><p>At Microsoft, every Windows feature had to clear security, privacy, accessibility and global-readiness gates before ship. The gate sat at pre-release, so about 40% of gated releases were affected, slipping 5 to 8 business days and shipping under pressure. This talk walks through how we treated compliance as a platform problem for 200+ feature teams: moving the gate to Beta, enforcing sign-off through CI, and building AI agents that cut a 7-hour global-readiness review to about 40 minutes and a 2-hour BC/DR plan review to about 20. The result was close to 100% of releases on time with no compliance-driven delay. You’ll see the six cycles of gate data that won over skeptical engineering leaders, what broke in the first version of the agents and how it was fixed, and a reusable playbook for shifting any cross-cutting gate left on your own platform.</p></p>
+              </div>
+              
+              
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Bio</h5>
+                <p><p>Anderson Gobbi is an Austin-based technology leader with 25 years at Microsoft, most recently as Lead PM for Windows Build Compliance, where he led governance across eight compliance areas for 200+ feature teams, moved the compliance gate left to Beta, and shipped AI agents that cut review cycles from hours to minutes. Earlier he built Microsoft’s global ITSM practice and the Onboarding Accelerator program, delivered through hundreds of engineers worldwide. He holds the Microsoft Certified Master credential and is the founder of ORB9, an applied-AI company with agentic systems in production for a utility serving 800K customers. He is co-author of a 2026 book on AI in mental health.</p></p>
+              </div>
+              
+
+              
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Video</h5>
+                
+                <div class="" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                  
+                  <button type="button" aria-label="Play video"
+                    data-src="https://www.youtube-nocookie.com/embed/dnpsJjhziLE?autoplay=1"
+                    onclick="var f=document.createElement('iframe');f.src=this.dataset.src;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.style.cssText='position:absolute;top:0;left:0;width:100%;height:100%;border:0;';this.replaceWith(f);"
+                    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#000 url('https://i.ytimg.com/vi/dnpsJjhziLE/hqdefault.jpg') center/cover;">
+                    <svg width="68" height="48" viewBox="0 0 68 48" aria-hidden="true"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.3 13 .3 24 .3 24s0 11 1.2 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.7 35 67.7 24 67.7 24s0-11-1.2-16.3z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+                  </button>
+                </div>
+                <a class="talk-yt-link" href="https://youtu.be/dnpsJjhziLE" target="_blank" rel="noopener">Watch on YouTube</a>
+              </div>
+              
+
+          </div><!--//card-->
+          <div class="card-footer text-muted">
+          </div>
+        </div><!--//card-->
+      </div><!--//col--> 
+
+    </div><!--//row-->
+  <div class="text-center mt-4 mb-2">
+    <a class="btn btn-secondary btn-lg" href="./">Full lineup and tickets</a>
+  </div>
+  </div><!--//container-->
+
+</section><!--//speakers-section-->
+
+
+
+<section id="sponsors-section" class="sponsors-section section">
+  <div class="container">
+    <h3 class="section-heading text-center mb-3">Sponsors &amp; Partners</h3>
+    <div class="section-intro text-center single-col-max mx-auto mb-5">Want to become a sponsor? Get in touch!</div>
+    <div class="row logos justify-content-center">
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://reliaburger.com/" target="_blank"><img src="../sponsors/reliaburger.webp?v=6b7d053a1c" style="--trim:7%" alt="Reliaburger"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.hockeystick.show" target="_blank"><img src="../sponsors/hockeystick.webp?v=8d7e53436f" style="--trim:16%" alt="Hockeystick"></a></div>
+      
+    </div><!--//row-->
+    <div class="sponsors-cta text-center pt-5">
+<div class="lead-scope">
+<div class="text-center">
+  <button class="btn-lead" id="lead-toggle" type="button" onclick="leadToggle()" aria-expanded="false" aria-controls="lead-panel">
+    Become A Sponsor
+    <span class="btn-lead-icon" aria-hidden="true">
+      <svg class="btn-lead-chevron" width="17" height="10" viewBox="0 0 14 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1,1 7,7 13,1"/></svg>
+    </span>
+  </button>
+</div>
+<div class="lead-panel" id="lead-panel">
+  <div class="lead-inner">
+    <form id="lead-form" novalidate>
+      <div class="lead-title">Let's talk!</div>
+      <div class="lead-sub">We'll email you and share prospectuses for relevant events.</div>
+      <div class="lead-grid">
+        <label class="lead-field"><span>Name</span><input type="text" name="name" autocomplete="name" required maxlength="80"></label>
+        <label class="lead-field"><span>Company</span><input type="text" name="company" autocomplete="organization" required maxlength="120"></label>
+        <label class="lead-field lead-field-wide"><span>Work email</span><input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+      </div>
+      <div class="lead-group" data-group="interests">
+        <div class="lead-group-label">We'd like to <em>(one or more)</em></div>
+        <div class="lead-chips">
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Sponsor"><span>Sponsor</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Host"><span>Host</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Partner"><span>Partner</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick at least one</div>
+      </div>
+      <div class="lead-group" data-group="brands">
+        <div class="lead-group-label">Conferences <em>(one or more)</em></div>
+        <div class="lead-chips">
+          
+          <label class="lead-chip lead-chip-platformday"><input type="checkbox" name="brands" value="PLATFORMday" checked><span>PLATFORMday</span></label>
+          
+          <label class="lead-chip lead-chip-llmday"><input type="checkbox" name="brands" value="LLMday"><span>LLMday</span></label>
+          
+          <label class="lead-chip lead-chip-sreday"><input type="checkbox" name="brands" value="SREday"><span>SREday</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick at least one</div>
+      </div>
+      <div class="lead-group" data-group="regions">
+        <div class="lead-group-label">Regions <em>(one or more)</em></div><div class="lead-chips">
+          
+          <label class="lead-chip"><input type="checkbox" name="regions" value="US" checked><span>US</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="regions" value="UK"><span>UK</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="regions" value="EU"><span>EU</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="regions" value="ASIA"><span>ASIA</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="regions" value="Middle East & Africa"><span>Middle East & Africa</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="regions" value="LATAM"><span>LATAM</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick at least one</div>
+      </div>
+      <div class="lead-group" data-group="budget">
+        <div class="lead-group-label">Budget</div>
+        <div class="lead-chips">
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="No budget"><span>No budget</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="Under $1K"><span>Under $1K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$1K-5K"><span>$1K-5K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$5K-10K"><span>$5K-10K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$10K-25K"><span>$10K-25K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$25K+"><span>$25K+</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick one</div>
+      </div>
+      <div class="lead-group lead-consent" data-group="consent">
+        <label class="lead-consent-label"><input type="checkbox" name="consent" value="yes" required><span>I agree to share all the information above with the organizer</span></label>
+        <div class="lead-group-hint">Required</div>
+      </div>
+      
+      <div class="lead-hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="lead-actions">
+        <button type="submit" class="btn btn-lead-send btn-lg" id="lead-submit">Send</button>
+        <a href="mailto:hello@platformday.com?subject=We%27d%20like%20to%20sponsor" class="lead-mailto-link" id="lead-mailto">use mailto instead</a>
+        <div class="lead-error" id="lead-error" hidden></div>
+      </div>
+    </form>
+    <div class="lead-done" id="lead-done" hidden></div>
+  </div>
+</div>
+</div>
+<style>
+.lead-scope { --lead-accent: #E2971D; --lead-accent-hover: #c9841a; --lead-accent-rgb: 226,151,29; --lead-pill-text: #E2971D; }
+.btn-lead {
+  display: inline-flex; align-items: center; gap: 12px;
+  background: #EC645E; color: #fff; border: none; border-radius: 999px;
+  padding: 13px 34px; font-family: 'Montserrat', sans-serif; font-size: 1.14rem; font-weight: 600;
+  letter-spacing: .01em; cursor: pointer; box-shadow: 0 4px 20px rgba(0,0,0,.07);
+  transition: background .2s, transform .1s, box-shadow .2s;
+}
+.btn-lead:hover  { background: #e73830; box-shadow: 0 4px 18px rgba(236,100,94,.35); }
+.btn-lead:active { transform: scale(.97); }
+.btn-lead-icon { display: flex; align-items: center; flex-shrink: 0; }
+.btn-lead-chevron { transition: transform .3s ease; }
+.btn-lead.open .btn-lead-chevron { transform: rotate(180deg); }
+.lead-panel { overflow: hidden; max-height: 0; transition: max-height .585s cubic-bezier(.4,0,.2,1); }
+.lead-inner {
+  background: #fff; color: #111; border: 1px solid #eee; border-radius: 16px; margin: 20px auto 0; padding: 36px 40px;
+  max-width: 700px; text-align: left; box-shadow: 0 4px 20px rgba(0,0,0,.07);
+}
+.lead-title { font-family: 'Montserrat', sans-serif; font-size: 1.1rem; font-weight: 700; color: #111; margin-bottom: 2px; }
+.lead-sub { font-size: .9rem; color: #555; margin-bottom: 22px; }
+.lead-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; margin-bottom: 20px; }
+.lead-field { display: block; margin: 0; }
+.lead-field-wide { grid-column: 1 / -1; }
+.lead-field > span { display: block; font-size: .8rem; font-weight: 600; color: #333; margin-bottom: 5px; letter-spacing: .02em; }
+.lead-field input {
+  width: 100%; border: 1px solid #ddd; border-radius: 10px; padding: 11px 14px; font-size: 1rem; color: #111;
+  background: #fff; outline: none; transition: border-color .2s, box-shadow .2s;
+}
+.lead-field input:focus { border-color: var(--lead-accent); box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.15); }
+.lead-field input.is-invalid { border-color: #EC645E; }
+.lead-group { margin-bottom: 18px; }
+.lead-group-label { font-size: .8rem; font-weight: 600; color: #333; margin-bottom: 8px; letter-spacing: .02em; }
+.lead-group-label em { display: none; font-style: normal; font-weight: 400; color: #888; }
+.lead-group.is-invalid .lead-group-label em { display: inline; }
+.lead-group-hint { display: block; visibility: hidden; font-size: .8rem; line-height: 1.2; min-height: 1.2em; color: #c0392b; margin-top: 6px; }
+.lead-group.is-invalid .lead-group-hint { visibility: visible; }
+.lead-group.is-invalid .lead-chip span { border-color: #EC645E; }
+.lead-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.lead-chip { position: relative; margin: 0; cursor: pointer; }
+.lead-chip input { position: absolute; opacity: 0; width: 0; height: 0; }
+.lead-chip span {
+  display: inline-block; padding: 8px 16px; border-radius: 999px; border: 1px solid #ddd;
+  background: #f0f0f0; color: #555; font-size: .9rem; font-weight: 600; user-select: none;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.lead-chip:hover span { border-color: var(--lead-accent); }
+.lead-chip input:checked + span { background: var(--lead-accent); border-color: var(--lead-accent); color: #fff; }
+.lead-chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-consent-label { display: flex; align-items: flex-start; gap: 10px; margin: 0; cursor: pointer; font-size: .9rem; color: #333; }
+.lead-consent-label input { appearance: none; -webkit-appearance: none; width: 18px; height: 18px; margin-top: 2px; flex-shrink: 0; border: 2px solid #bbb; border-radius: 4px; background: #fff; cursor: pointer; }
+.lead-consent-label input:checked { background: var(--lead-accent) url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M2 6.5l2.5 2.5L10 3.5'/%3E%3C/svg%3E") center / 12px 12px no-repeat; border-color: var(--lead-accent); }
+.lead-consent-label input:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-group.is-invalid .lead-consent-label { color: #c0392b; }
+/* conference chips wear their own brand colours */
+.lead-chip-sreday input:checked + span { background: #713660; border-color: #713660; color: #fff; }
+.lead-chip-sreday input:focus-visible + span { box-shadow: 0 0 0 3px rgba(113,54,96,.3); }
+.lead-chip-platformday input:checked + span { background: #E2971D; border-color: #E2971D; color: #fff; }
+.lead-chip-platformday input:focus-visible + span { box-shadow: 0 0 0 3px rgba(226,151,29,.35); }
+.lead-hp { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+.lead-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 6px; }
+.btn-lead-send { min-width: 140px; background: var(--lead-accent); color: #fff; border: none; }
+.btn-lead-send:hover, .btn-lead-send:focus { background: var(--lead-accent-hover); color: #fff; }
+.btn-lead-send[disabled] { opacity: .65; cursor: default; }
+.lead-mailto-link { font-size: .9rem; color: #888; text-decoration: none; }
+.lead-mailto-link:hover, .lead-mailto-link:focus { color: #555; text-decoration: underline; }
+.lead-error { font-size: .9rem; color: #c0392b; }
+.lead-error a { color: var(--lead-accent); font-weight: 600; }
+.lead-done { font-size: 1rem; color: #111; line-height: 1.6; }
+.lead-done strong { font-family: 'Montserrat', sans-serif; }
+@media (max-width: 575.98px) {
+  .lead-inner { padding: 26px 20px; }
+  .lead-grid { grid-template-columns: 1fr; }
+}
+/* ── dark variant for event pages (white page background) ── */
+.lead-inner { background: #1a1a1a; color: #f2f2f2; border: 1px solid #2a2a2a; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+.lead-title { color: #fff; }
+.lead-sub { color: #cfcfcf; }
+.lead-field > span, .lead-group-label { color: #e6e6e6; }
+.lead-group-label em { color: #b5b5b5; }
+.lead-field input { background: #e9e9e9; border-color: #e9e9e9; color: #111; }
+.lead-field input:focus { border-color: var(--lead-accent); box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-field input.is-invalid { border-color: #EC645E; box-shadow: 0 0 0 2px rgba(236,100,94,.35); }
+.lead-chip span { background: #3a3a3a; border-color: #4d4d4d; color: #f2f2f2; }
+.lead-chip:hover span { border-color: var(--lead-accent); }
+.lead-chip input:checked + span { background: var(--lead-accent); border-color: var(--lead-accent); color: #fff; }
+.lead-chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.4); }
+.lead-chip-llmday input:checked + span { background: #26986A; border-color: #26986A; color: #fff; }
+.lead-chip-sreday input:checked + span { background: #713660; border-color: #713660; color: #fff; }
+.lead-chip-platformday input:checked + span { background: #E2971D; border-color: #E2971D; color: #fff; }
+.lead-group.is-invalid .lead-chip span { border-color: #ff8a80; }
+.lead-group-hint, .lead-error { color: #ffb3ad; }
+.lead-error a { color: #f0b95a; }
+.lead-consent-label { color: #f2f2f2; }
+.lead-consent-label input { border-color: #777; background: #e9e9e9; }
+.lead-consent-label input:checked { background: var(--lead-accent) url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M2 6.5l2.5 2.5L10 3.5'/%3E%3C/svg%3E") center / 12px 12px no-repeat; border-color: var(--lead-accent); }
+.lead-group.is-invalid .lead-consent-label { color: #ffb3ad; }
+.lead-mailto-link { color: #cfcfcf; }
+.lead-mailto-link:hover, .lead-mailto-link:focus { color: #fff; }
+.lead-done { color: #f2f2f2; }
+/* "No budget" switches the Sponsor chip off (hint on hover) */
+.lead-chips .lead-chip.is-off { cursor: not-allowed; }
+.lead-chips .lead-chip.is-off span { opacity: .4; border-style: dashed; }
+.lead-chips .lead-chip.is-off span, .lead-chips .lead-chip.is-off:hover span { border-color: #999; }
+.lead-chip.is-off::after {
+  content: attr(data-hint); position: absolute; left: 0; bottom: calc(100% + 6px); z-index: 5;
+  background: var(--lead-accent); color: #fff; font-size: .78rem; font-weight: 600; white-space: nowrap;
+  padding: 5px 10px; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.18);
+  opacity: 0; pointer-events: none; transition: opacity .15s;
+}
+.lead-chip.is-off:hover::after { opacity: 1; }
+</style>
+<script>
+var LEAD_FORM_URL = "https://script.google.com/macros/s/AKfycbxq_ZaBpS3C0vp9OIGZz3VboGh83sgfW9D-nTF3s_8HSmdWICh268bXqmTpsgOV8CslDw/exec";
+var LEAD_BRAND    = "platformday";
+var LEAD_MAILTO   = "mailto:hello@platformday.com";
+
+function leadFit() {
+  var btn = document.getElementById('lead-toggle'), panel = document.getElementById('lead-panel');
+  if (btn.classList.contains('open')) panel.style.maxHeight = panel.scrollHeight + 'px';
+}
+function leadToggle() {
+  var btn = document.getElementById('lead-toggle'), panel = document.getElementById('lead-panel');
+  var open = btn.classList.toggle('open');
+  panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0';
+  btn.setAttribute('aria-expanded', String(open));
+  if (open) setTimeout(function() {
+    var first = panel.querySelector('input[name="name"]');
+    if (first && !first.disabled) first.focus({ preventScroll: true });
+  }, 600);
+}
+window.addEventListener('resize', leadFit);
+// Open (never close) the panel - used when the visitor arrives via the navbar "Sponsor" link or #sponsor
+function leadOpen() {
+  if (!document.getElementById('lead-toggle').classList.contains('open')) leadToggle();
+}
+if (location.hash === '#sponsors') document.addEventListener('DOMContentLoaded', leadOpen);
+window.addEventListener('hashchange', function() { if (location.hash === '#sponsors') leadOpen(); });
+document.querySelectorAll('a[href="#sponsors"]').forEach(function(a) {
+  a.addEventListener('click', function() { setTimeout(leadOpen, 0); });
+});
+
+function leadCollect(form) {
+  var fd = new FormData(form);
+  return {
+    name:      (fd.get('name') || '').trim(),
+    email:     (fd.get('email') || '').trim(),
+    company:   (fd.get('company') || '').trim(),
+    interests: fd.getAll('interests'),
+    brands:    fd.getAll('brands'),
+    regions:   fd.getAll('regions'),
+    budget:    fd.get('budget') || '',
+    consent:   fd.get('consent') === 'yes',
+    website:   fd.get('website') || '',
+    brand:     LEAD_BRAND,
+    page:      location.href
+  };
+}
+function leadInterestPhrase(d) {
+  var map = { Sponsor: 'Sponsoring', Host: 'Hosting', Partner: 'Partnering' };
+  var parts = d.interests.map(function(i) { return map[i] || i; });
+  return parts.length ? parts.join(' and ') : 'Sponsoring';
+}
+function leadMailto(d) {
+  var subject = (d.company || 'Sponsorship inquiry') + (d.brands.length ? ' <> ' + d.brands.join(', ') : '');
+  var body = 'Hi Mark,\n\n' + d.name + ' from ' + d.company + ' would like to learn more about ' + leadInterestPhrase(d) + ':\n\n' +
+             '- Name: ' + d.name + '\n- Email: ' + d.email + '\n- Company: ' + d.company + '\n' +
+             '- Conferences: ' + d.brands.join(', ') + '\n- Regions: ' + d.regions.join(', ') + '\n- Budget: ' + d.budget + '\n\nThanks!';
+  return LEAD_MAILTO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+}
+function leadValidate(form, d) {
+  var firstBad = null;
+  ['name', 'email', 'company'].forEach(function(k) {
+    var el = form.elements[k];
+    var bad = !d[k] || (k === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d[k]));
+    el.classList.toggle('is-invalid', bad);
+    if (bad && !firstBad) firstBad = el;
+  });
+  ['interests', 'brands', 'regions', 'budget', 'consent'].forEach(function(k) {
+    var group = form.querySelector('.lead-group[data-group="' + k + '"]');
+    var bad = Array.isArray(d[k]) ? d[k].length === 0 : !d[k];
+    group.classList.toggle('is-invalid', bad);
+    if (bad && !firstBad) firstBad = group.querySelector('input');
+  });
+  if (firstBad) firstBad.focus({ preventScroll: true });   // mark + focus, but never scroll the page
+  leadFit();
+  return !firstBad;
+}
+function leadShowError(msg, d) {
+  var err = document.getElementById('lead-error');
+  err.innerHTML = msg + ' <a href="' + leadMailto(d) + '">Email us directly</a> instead.';
+  err.hidden = false;
+  leadFit();
+}
+// "No budget" = no sponsorship: untick + switch off the Sponsor chip, back on for any real budget
+function leadBudgetGate(form) {
+  var b = form.querySelector('input[name="budget"]:checked');
+  var none = !!b && b.value === 'No budget';
+  var sp = form.querySelector('input[name="interests"][value="Sponsor"]');
+  if (!sp) return;
+  if (none) sp.checked = false;
+  sp.disabled = none;
+  var chip = sp.closest('.lead-chip');
+  chip.classList.toggle('is-off', none);
+  if (none) chip.setAttribute('data-hint', 'no budget = no sponsorship'); else chip.removeAttribute('data-hint');
+}
+// Clear a group's "pick at least one" marker as soon as something is picked
+document.getElementById('lead-form').addEventListener('change', function(ev) {
+  var group = ev.target.closest('.lead-group');
+  if (group) group.classList.remove('is-invalid');
+  if (ev.target.classList) ev.target.classList.remove('is-invalid');
+  if (ev.target.name === 'budget') leadBudgetGate(this);
+  leadFit();
+});
+document.getElementById('lead-form').addEventListener('submit', function(ev) {
+  ev.preventDefault();
+  var form = this, d = leadCollect(form);
+  var err = document.getElementById('lead-error'); err.hidden = true;
+  if (!leadValidate(form, d)) return;
+  if (!LEAD_FORM_URL) { location.href = leadMailto(d); return; }   // endpoint not configured yet
+  var btn = document.getElementById('lead-submit');
+  btn.disabled = true; btn.textContent = 'Sending...';
+  var ctrl = ('AbortController' in window) ? new AbortController() : null;
+  var timer = ctrl ? setTimeout(function() { ctrl.abort(); }, 12000) : null;
+  fetch(LEAD_FORM_URL, { method: 'POST', body: JSON.stringify(d), signal: ctrl ? ctrl.signal : undefined })
+    .then(function(r) { return r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)); })
+    .then(function(res) {
+      if (!res || !res.ok) throw new Error((res && res.error) || 'rejected');
+      var first = d.name.split(/\s+/)[0].replace(/[<>&"]/g, '');
+      var done = document.getElementById('lead-done');
+      done.innerHTML = "<strong>Thanks " + first + "!</strong> Check your inbox and spam, we'll be in touch soon.";
+      form.hidden = true; done.hidden = false;
+      if (typeof gtag === 'function') gtag('event', 'lead_form_submit', { brand: LEAD_BRAND });
+      leadFit();
+    })
+    .catch(function() {
+      btn.disabled = false; btn.textContent = 'Send';
+      leadShowError("Hmm, that didn't go through.", d);
+    })
+    .then(function() { if (timer) clearTimeout(timer); });
+});
+</script></div>
+  </div><!--//container-->
+</section><!--//sponsors-section-->
+
+
+
+
+
+
+<footer class="footer py-5 theme-bg-primary">
+    <div class="container text-center">
+
+        <ul class="social-list list-inline mb-4">
+            <li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/platformday/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a href="mailto:hello@platformday.com"><i class="fas fa-envelope fa-fw"></i></a></li>
+            <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@platformday"><i class="fab fa-youtube fa-fw"></i></a></li>
+        </ul>
+        
+        <style>.footer-family { color: rgba(255,255,255,.85); font-size: .85rem; } .footer-family a { color: #fff; font-weight: 700; text-decoration: none; }
+          .footer-family a:hover, .footer-family a:focus { color: #FFEFC7; opacity: 1; text-decoration: none; }</style>
+        
+        <p class="footer-family mb-2">Our other brands: <a href="https://sreday.com/">SREday</a>, <a href="https://llmday.com/">LLMday</a>, <a href="https://www.conf42.com/">Conf42</a></p>
+        <p class="footer-family mb-4"><a href="/assets/tnc.pdf" target="_blank">Terms &amp; conditions</a> &middot; <a href="/assets/privacy.pdf" target="_blank">Privacy Policy</a> &middot; <a href="/llms.txt">llms.txt</a></p>
+
+
+    </div><!--//container-->
+</footer>
+
+
+<!-- Javascript -->
+<script defer src="/assets/plugins/bootstrap/js/bootstrap.bundle.min.js?v=d722fa9982"></script>
+<script defer src="/assets/plugins/smoothscroll.min.js?v=5d08587d4d"></script>
+<script defer src="/assets/plugins/gumshoe/gumshoe.polyfills.min.js?v=c16ae2d7c9"></script>
+<script defer src="/assets/js/main.js?v=66c966f305"></script>
+<script defer src="/assets/js/community.js?v=225c4aa3b8" data-brand="platformday"></script>
+
+<script>
+/* Speaker shards lean up to 1 degree towards the cursor - desktop mouse only, off for reduced motion */
+(function shardTilt() {
+  if (!matchMedia('(hover: hover) and (pointer: fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var SEL = '.spk-glass .card:not(.talk-speaker):not(.talk-content)', MAX = 1;   /* talk pages hold still: easier to read (Marek 2026-10-31) */
+  var active = null, st = null, raf = 0;
+  function frame() {
+    raf = 0;
+    if (!st) return;
+    st.rx += (st.tx - st.rx) * .14; st.ry += (st.ty - st.ry) * .14;
+    st.card.style.transform = 'perspective(900px) rotateX(' + st.rx.toFixed(3) + 'deg) rotateY(' + st.ry.toFixed(3) + 'deg)';
+    if (Math.abs(st.tx - st.rx) + Math.abs(st.ty - st.ry) > .005) raf = requestAnimationFrame(frame);
+    else if (!st.on) { st.card.style.transform = ''; st = null; }
+  }
+  function kick() { if (!raf) raf = requestAnimationFrame(frame); }
+  function release() { if (st) { st.on = false; st.tx = st.ty = 0; kick(); } active = null; }
+  document.addEventListener('pointermove', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    var card = e.target.closest ? e.target.closest(SEL) : null;
+    if (card !== active) {
+      release();
+      active = card;
+      if (card) st = { card: card, rx: 0, ry: 0, tx: 0, ty: 0, on: true };
+    }
+    if (!st || !active) return;
+    var r = active.getBoundingClientRect();
+    var m = Math.min(3, MAX * Math.max(1, 600 / r.width));   /* narrow cards lean further, so every card reads like a 1 degree event card */
+    st.tx = -((e.clientY - r.top) / r.height - .5) * m * 2;
+    st.ty = ((e.clientX - r.left) / r.width - .5) * m * 2;
+    kick();
+  }, { passive: true });
+  document.documentElement.addEventListener('pointerleave', release);
+})();
+</script>
+
+<script>/* rewrite_assets.py: reload when a newer copy of this page is out */(function(){var m=document.querySelector('meta[name="build"]');if(!m||!window.fetch)return;var mine=m.getAttribute('content'),busy=0,bar=null,seg=location.pathname.split('/')[1]||'',base=/^20\d\d-/.test(seg)?'/'+seg+'/':'/',key='';try{key=decodeURIComponent(location.pathname.slice(base.length))}catch(e){return}function live(j){var p=j&&j.pages;if(!p)return null;return p[key]||p[key+'index.html']||p[key+'.html']||p[key+'/index.html']||null}function engaged(){var a=document.activeElement;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return true;var f=document.querySelectorAll('input,textarea');for(var i=0;i<f.length;i++){var e=f[i];if(/^(checkbox|radio)$/.test(e.type)?e.checked!==e.defaultChecked:(e.type!=='hidden'&&e.value!==e.defaultValue))return true}return !!document.querySelector('.modal.show')}function offer(){if(bar||!document.body)return;bar=document.createElement('div');bar.setAttribute('role','status');bar.style.cssText='position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:2000;display:flex;gap:12px;align-items:center;max-width:calc(100% - 32px);background:#111;color:#fff;padding:10px 12px 10px 18px;border-radius:999px;font:600 14px/1.3 Montserrat,sans-serif;box-shadow:0 4px 18px rgba(0,0,0,.3)';var t=document.createElement('span');t.textContent='This page was just updated (schedule, speakers or sponsors)';bar.appendChild(t);var b=document.createElement('button');b.type='button';b.textContent='Refresh';b.style.cssText='border:0;border-radius:999px;padding:6px 14px;font:inherit;cursor:pointer;background:#fff;color:#111';b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(auto){if(busy||document.visibilityState==='hidden')return;busy=1;fetch(base+'build.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){busy=0;var now=live(j);if(!now||now===mine)return;var again=false,k='fresh-reload:'+location.pathname;try{again=sessionStorage.getItem(k)===now;sessionStorage.setItem(k,now)}catch(e){}if(auto&&!again&&!engaged())location.reload();else offer()})['catch'](function(){busy=0})}check(true);document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')check(true)});addEventListener('pageshow',function(e){if(e.persisted)check(true)});setInterval(function(){check(false)},300000)})()</script>
+</body>
+</html>
