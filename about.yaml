@@ -18,8 +18,8 @@
 blurb: >-
   <strong>PLATFORMday</strong> is a worldwide series of community in-person events for people shipping
   software.<br>
-  Hot topics: platforms for AI agents, internal developer platforms, Kubernetes and GPU
-  inference.
+  Hot topics: internal developer platforms, platform engineering, self-service
+  automation and hybrid cloud.
 categories:
   - name: Platform Engineering
     keywords: [platform engineering, platform team, platform as a product, paved road, golden path, platform strateg]
