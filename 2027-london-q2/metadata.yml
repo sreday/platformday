@@ -9,6 +9,7 @@ event_state: before
 date_string: "May 13, 2027"
 location_string: "Everyman Canary Wharf, London, UK"
 city_name: "London"
+stage_city: london   # header "on stage" with six 3D things from this city; without this line: the photo header
 # get this from the event url (empty until the Luma event exists = "Tickets will be available soon")
 luma_evt: evt-KM2FqJdRokcFSfa
 # paid event (unlike the other PLATFORMdays): no FREE badge, the teasers show the PLAT20 / PLAT40 ball

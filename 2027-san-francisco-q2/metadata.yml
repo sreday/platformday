@@ -10,6 +10,7 @@ event_state: before
 date_string: "April 15, 2027"
 location_string: "Harness HQ, San Francisco, US"
 city_name: "San Francisco"
+stage_city: san-francisco   # header "on stage" with six 3D things from this city; without this line: the photo header
 # get this from the event url (empty until the Luma event exists = "Tickets will be available soon")
 luma_evt: evt-hBhNDKvWNovD5vi
 # paid event: no FREE badge, the teasers show the PLAT20 / PLAT40 ball
