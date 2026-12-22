@@ -21,11 +21,12 @@ cfp_url: https://cfp.ninja/e/platformday-2027-london-q2
 days: 1
 attendees: 100
 speakers: 10+
-tracks: 2
+tracks: 3
 
 rooms:
 - screen 1
 - screen 2
+- screen 3
 
 breaks:
 - title: Coffee break
