@@ -1,4 +1,4 @@
-{# Header "on stage" of the home page (Marek 2026-12-22): the logo, six floating pieces, a punchline (the next one on every refresh) and the topics.
+{# Header "on stage" of the home page (Marek 2026-12-22): the logo, six floating pieces, the punchlines (fifteen, a new one every five seconds) and the topics.
    What is written here is a complete header: text and flat pictures, placed by assets/stage/stage.css. assets/stage/stage.js brings it to life afterwards, in 3D
    where the visitor's device copes with it. Everyone without 3D: data-3d="off"; pictures that do not move: data-3d="still". To look at one version:
    ?header=3d, ?header=flat, ?header=still. Back to the photo header: take the index.html branch out of _base.html (header, buttons, style, script). #}
@@ -10,8 +10,8 @@
 	</div>
 	<div class="hx-copy">
 		<p class="hx-eyebrow">In-person conferences</p>
-		<h1 class="hx-h1"><span class="visually-hidden">PLATFORMday, Platform Engineering conferences: </span><span id="punch" data-lines="Who owns this service?|Drift detected.|The only good ticket.|YAML, with friends.|Less toil. More talk.">Who owns this service?</span></h1>
-		<script>/* the next punchline on every refresh, set before anything is painted */(function(){var p=document.getElementById("punch"),l=p.getAttribute("data-lines").split("|"),n;try{n=sessionStorage.getItem("hx-line")}catch(e){}n=n?(+n+1)%l.length:Math.floor(Date.now()/1e3)%l.length;p.textContent=l[n];try{sessionStorage.setItem("hx-line",n)}catch(e){}})()</script>
+		<h1 class="hx-h1"><span class="visually-hidden">PLATFORMday, Platform Engineering conferences: </span><span id="punch" data-lines="Who owns this service?|Plan: 47 to destroy.|Drift detected.|Works on my cluster.|State locked since May.|YAML, with friends.|Pinned to latest.|The only good ticket.|Re-run failed jobs.|Just one more sidecar.|The secret is base64.|Less toil. More talk.|Stuck in Terminating.|Adopted by two teams.|Self-service. Ask ops.">Who owns this service?</span></h1>
+		<script>/* a visit starts with the next punchline, set before anything is painted; stage.js changes them every five seconds */(function(){var p=document.getElementById("punch"),l=p.getAttribute("data-lines").split("|"),n;try{n=sessionStorage.getItem("hx-line")}catch(e){}n=n?(+n+1)%l.length:Math.floor(Date.now()/1e3)%l.length;p.textContent=l[n];try{sessionStorage.setItem("hx-line",n)}catch(e){}})()</script>
 		<p class="hx-sub">Platform Engineering, DevEx and Infrastructure</p>
 	</div>
 </div><!--//hero-block-->
