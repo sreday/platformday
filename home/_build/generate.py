@@ -112,8 +112,9 @@ context["hero_regions"] = (" & ".join(_regions) if len(_regions) < 3 else
                            ", ".join(_regions[:-1]) + " & " + _regions[-1] if len(_regions) == 3 else "Worldwide")
 print("Hero regions: %s" % (context["hero_regions"] or "-"))
 
-# EVENT CARDS "ON STAGE" (Marek 2026-12-23): the events in stage_cards.json have a card with the logo and four things from their city: a picture (photo_url, also the link preview) and the live card that
-# cards.js lays over it under the mouse. Both are made from the same numbers by _assets/stage-cards/make_cards.py; a card that shows another day than its event has to be made again.
+# EVENT CARDS "ON STAGE" (Marek 2026-12-23), parked on the home page since the same evening: "For the main website, we'll roll back the old visuals for now, I like them more." The code stays: an
+# event whose photo_url is its picture in assets/stage/cards/ gets the live card back (cards.js lays it over the picture under the mouse). Those pictures are the events' link previews and
+# thumbnails now (/<event>/teasers/), made by _assets/stage-cards/make_cards.py from the same numbers in stage_cards.json.
 import json as _cards_json
 try:
     with open("stage_cards.json", encoding="utf-8") as _f:
