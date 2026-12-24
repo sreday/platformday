@@ -9,6 +9,7 @@ event_state: after
 date_string: "October 15, 2026"
 location_string: "The Sunset Room, Austin, Texas, USA"
 city_name: "Austin"
+stage_city: austin   # header "on stage" with six 3D things from this city; without this line: the photo header
 # get this from the event url
 luma_evt: evt-nY7FR4LEtAu2bMr
 cfp_url: https://cfp.ninja/e/platformday-2026-austin-q4

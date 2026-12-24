@@ -9,6 +9,7 @@ event_state: after
 date_string: "November 6, 2026"
 location_string: "Sentry, San Francisco, California, USA"
 city_name: "San Francisco"
+stage_city: san-francisco   # header "on stage" with six 3D things from this city; without this line: the photo header
 calendly_sponsor_url: "https://calendly.com/sreday/30min"
 # get this from the event url (empty until the Luma event exists = "Tickets will be available soon")
 luma_evt: evt-1TVXI2HPW5Ah0pL
