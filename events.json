@@ -1,0 +1,57 @@
+{
+ "brand": "PLATFORMday",
+ "site": "https://platformday.com/",
+ "updated": "2026-12-26",
+ "discount": {
+  "code": "AGENT20",
+  "percent_off": 20,
+  "applies_to": "paid tickets booked through an AI assistant"
+ },
+ "events": [
+  {
+   "brand": "PLATFORMday",
+   "name": "PLATFORMday NYC 2027 Q1",
+   "url": "https://platformday.com/2027-nyc-q1/",
+   "date": "February 25, 2027",
+   "start": "2027-02-25T09:00:00-05:00",
+   "place": "Harness HQ, New York, US",
+   "city": "NYC",
+   "region": "US East Coast",
+   "format": "in person",
+   "tickets": "https://lu.ma/event/evt-naAD2Qq5ETQptEa",
+   "call_for_papers": "https://cfp.ninja/e/platformday-2027-nyc-q1",
+   "sponsor": "https://platformday.com/sponsor/?event=2027-nyc-q1&ref=agent",
+   "details": "https://platformday.com/2027-nyc-q1/llms.txt"
+  },
+  {
+   "brand": "PLATFORMday",
+   "name": "PLATFORMday San Francisco 2027 Q2",
+   "url": "https://platformday.com/2027-san-francisco-q2/",
+   "date": "April 15, 2027",
+   "start": "2027-04-15T09:00:00-07:00",
+   "place": "Harness HQ, San Francisco, US",
+   "city": "San Francisco",
+   "region": "US West Coast",
+   "format": "in person",
+   "tickets": "https://lu.ma/event/evt-hBhNDKvWNovD5vi",
+   "call_for_papers": "https://cfp.ninja/e/platformday-2027-san-francisco-q2",
+   "sponsor": "https://platformday.com/sponsor/?event=2027-san-francisco-q2&ref=agent",
+   "details": "https://platformday.com/2027-san-francisco-q2/llms.txt"
+  },
+  {
+   "brand": "PLATFORMday",
+   "name": "PLATFORMday London 2027 Q2",
+   "url": "https://platformday.com/2027-london-q2/",
+   "date": "May 13, 2027",
+   "start": "2027-05-13T09:30:00+01:00",
+   "place": "Everyman Canary Wharf, London, UK",
+   "city": "London",
+   "region": "UK",
+   "format": "in person",
+   "tickets": "https://lu.ma/event/evt-KM2FqJdRokcFSfa",
+   "call_for_papers": "https://cfp.ninja/e/platformday-2027-london-q2",
+   "sponsor": "https://platformday.com/sponsor/?event=2027-london-q2&ref=agent",
+   "details": "https://platformday.com/2027-london-q2/llms.txt"
+  }
+ ]
+}

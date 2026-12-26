@@ -1,0 +1,35 @@
+# PLATFORMday San Francisco 2026 Q4
+
+> PLATFORMday San Francisco 2026 Q4, a one-day in-person conference on Platform Engineering, Developer Experience and Infrastructure, took place on November 6, 2026 at Sentry HQ, San Francisco. Talks, speakers and videos.
+
+- Event page: https://platformday.com/2026-san-francisco-q4/
+- When: November 6, 2026, starts at 09:00 local time
+- Where: Sentry, 45 Fremont St, San Francisco, CA 94105, USA
+
+## Talks (24)
+- Sentry 101: Find It, Fix It, Ship It - Wassim Melakhessou (Sentry)
+- Agentic Engineering Platforms - Jimmy Caputo (Harness)
+- Agents Write the Code. The Platform Has to Prove It Works. - Arjun Iyer (Signadot)
+- Automating Maintenance with AI - Gordon Worley (Pulley)
+- Measuring the Exact ROI of AI : A Framework for Quantifying the Return on Agentic AI Investments - Gaurav Vashisht (Kraken Digital Asset Exchange)
+- DEVSECOPS at the Speed of AI - Richard Goetz (GLZR)
+- Preventing a Software Dark Age - Byron Ellis (Faros)
+- Terraform MCP server: Four real-world AI infrastructure patterns - YuZhao Zhang (HashiCorp)
+- From Reactive Ops to Audit-Ready Flow: Architecting Continuous Compliance & Secure AI Governance - Lakshmi Mamidala (Boeing)
+- The Glue Is the Platform: Why Most Production Errors Live Between Teams - Gaston Acosta Ramas (Rivian and Volkswagen technologies)
+- Let the Job Survive: Fault-Tolerant GPU Training Without the 3am Page - Marcello Golfieri (Clockwork Systems) and Lin She (Clockwork Systems)
+- Hurdles for Adoption of AI Across Incident Management - Manu Gurudatha (PagerDuty)
+- Your Logs Vanished and Nothing Errored: Three Ways Kubernetes Drops Logs Silently - Prasad M K (Wipro)
+- Green Builds, Red Dashboards: Building Platforms That Catch Release Failures Early - Sujeeth Pasham (Senior Software Engineer)
+- Ship Meaning With the Data: CI/CD for Semantic Layers and Agent Assets - Matthew Senick (Sigma Computing)
+- Agent Sandboxes Are the Missing Runtime for AI - Roy Derks (IBM)
+- Ghost APIs — Why Your Deprecated Endpoints Are an Attacker's Best Friend - Arunkumar Mathiyazhagan (Amazon)
+- Your Platform Users Aren't Always Software Engineers - An Phan (Hippo Harvest)
+- Kill It and Watch It Come Back: Hands-on with Reliaburger - Mark Pawlikowski (Reliaburger)
+- Beyond the AI Demo: Building Automation That Works in the Real World - Gabe Gramajo (Ideas Factory)
+- From Open Weights to Production: Inference, Search & Agent Harnesses - Sako M (you.com)
+- Operational Excellence - Ryan Doherty (Netflix)
+- Beyond the Sunset: Real-World Lessons Migrating from Ingress-NGINX to Kubernetes Gateway API at Scale - Hariharan Subramanian (Microsoft)
+- Agent Config Is Platform Config - Sujoy Datta Choudhury (Amazon)
+
+This event is over. Upcoming PLATFORMday events: https://platformday.com/
