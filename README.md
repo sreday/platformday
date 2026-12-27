@@ -171,6 +171,9 @@ The home page `#sponsor` section has an "Email us" expandable form under the Cal
 - Deploy / re-deploy steps are in the header comment of `_build/lead-form.gs` (kept in the llmday repo; one deployment serves all brands) (Web app, Execute as: Me,
   Who has access: Anyone). Editing the script needs a new deployment *version*; the URL stays the same.
 - Same deployment can serve sreday/platformday: the form sends `brand`, the script maps it to inbox + alias.
+- "Schedule a call" (`_meeting.html`, 2026-12-27: every sponsor form - front page, /sponsor/, /host/, event and talk pages, Conf42) books
+  the call on scan.sreday.com (badger repo, `snoop/book.go`). Same file everywhere; the master is sreday's
+  `home/_templates/_meeting.html`: edit it there and copy it to every `_templates/` that has one.
 - The email lists `Form sent from: <page URL>` (home page -> `https://platformday.com/`, event page -> its folder URL).
 - Event pages (event index + talk pages) use the same form as the "Become A Sponsor" pill via
   `_event_template/_templates/_lead_form.html` (propagated into every `20*/_templates/`); the event build
