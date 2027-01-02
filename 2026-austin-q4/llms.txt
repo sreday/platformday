@@ -1,0 +1,26 @@
+# PLATFORMday Austin 2026 Q4
+
+> PLATFORMday Austin 2026 Q4, a one-day in-person conference on Platform Engineering, Developer Experience and Infrastructure, took place on October 15, 2026 at The Sunset Room, Austin. Talks, speakers and videos.
+
+- Event page: https://platformday.com/2026-austin-q4/
+- When: October 15, 2026, starts at 09:00 local time
+- Where: The Sunset Room, 310 E 3rd St, Austin, TX 78701, USA
+
+## Talks (15)
+- The Air-Gapped AI: Running Local Models Behind the Firewall - Thomas Cameron (Red Hat)
+- Fitting any business into a data structure - Daniel Hudsky
+- The Third Option - Jay Paulson (Symetra)
+- From Prototype to Production: Engineering AI Products That Last - Bradley Friemel (LoanLight)
+- Multiplayer Agentic Software Development - Michael Angstadt (ClosedLoop.ai)
+- Kill It and Watch It Come Back: Hands-on with Reliaburger - Mark Pawlikowski (Reliaburger)
+- Building a Software Factory: Your Tickets Are the Benchmarks - Nikita Pestrov (Zello)
+- The Exam Moved to Monday: Agent Memory That Knows What to Forget - Felipe Sanz (New Premise)
+- Zero-Waste Compute: Turning Idle Workstations into a Private AI Cluster - Timothy Porter (Mod Tech Labs)
+- vLLM Explained: What an Open Source Inference Server Actually Does - Raul Leite (Red Hat)
+- Trusting Hundreds of Agents in Production - Nelma Perera (Egen)
+- The 5 Laws of Platform Scaling - MJ Jones (Honeycomb.io)
+- The Second Tenant Problem: When an AI Pipeline Becomes a Platform - Kishore Pulagam (PayPal)
+- Compliance as a Platform: Shift Left, Then Automate - Anderson Gobbi (ORB9 (ex-Microsoft))
+- The Adoption Gap - German Martinez (Port.io)
+
+This event is over. Upcoming PLATFORMday events: https://platformday.com/

@@ -1,0 +1,10 @@
+YouTube,status,name,track,day,organization,photo,linkedin,linkedin2,twitter,twitter2,title,abstract,description,bio
+,talk,Vicente Junior,1,1,MBRF Global Food Company,Vicente Junior.png,https://www.linkedin.com/in/vicente-r-junior,,,,Building an AI-Enabled Software Delivery Platform at Enterprise Scale,"How can enterprises move beyond individual AI coding assistants and build an integrated software delivery ecosystem?
+
+This session explores our experience implementing AI and Spec-Driven Development (SDD) within a complex enterprise landscape that includes SAP, Salesforce, custom applications, and legacy systems.
+
+I will discuss how we connect business requirements, engineering workflows, delivery platforms, and human approval gates, achieving a 50% increase in project delivery speed.
+
+I will also share our architectural vision for scaling agentic AI and evolving toward more autonomous software delivery.",,"Vicente Rosa Junior is a technology executive with 20 years of experience in software engineering, consulting, and technology leadership. As Head of Technology at MBRF, he leads technology initiatives across commercial, marketing, finance, and shared services.
+
+Over the past two years, he has been driving AI adoption across software development and business operations, focusing on engineering productivity, organizational transformation, and measurable business value."
